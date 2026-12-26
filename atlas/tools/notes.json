@@ -1,0 +1,442 @@
+{
+ "Molothrus bonariensis": {
+  "es": "No hace nido: pone sus huevos en nidos ajenos, a menudo de chincol, y otras aves crían a sus polluelos. El macho es negro con brillo violeta.",
+  "en": "It builds no nest. It lays its eggs in the nests of others, often the chincol, which then raise its chicks. The male is black with a violet shine."
+ },
+ "Leistes loyca": {
+  "es": "El macho luce garganta y pecho rojos, visibles desde lejos sobre un poste o un matorral. Vive en praderas y estepas, donde busca insectos y semillas en el suelo.",
+  "en": "The male's red throat and breast stand out from far away on a post or a bush. It lives in meadows and steppe, feeding on insects and seeds on the ground."
+ },
+ "Zonotrichia capensis": {
+  "es": "Está en plazas, campos y cerros de casi todo el país. Su canto cambia de una zona a otra: los chincoles de lugares distintos tienen dialectos.",
+  "en": "It lives in squares, farmland and hills across most of the country. Its song changes from place to place: chincoles from different areas have dialects."
+ },
+ "Troglodytes musculus": {
+  "es": "Pequeño, inquieto y de cola levantada, anida en cualquier hueco, incluso en muros y tarros. Su canto es largo y muy fuerte para un ave de unos diez gramos.",
+  "en": "Small and restless, tail cocked, it nests in any hole, even in walls and tins. Its song is long and very loud for a bird of about ten grams."
+ },
+ "Aphrastura spinicauda": {
+  "es": "Es una de las aves más comunes del bosque austral. Recorre los troncos en grupos, casi sin parar de llamar, y las plumas de su cola terminan en espinas.",
+  "en": "One of the commonest birds of the southern forest. It works along the trunks in groups, calling almost without rest, and its tail feathers end in spines."
+ },
+ "Scelorchilus albicollis": {
+  "es": "Vive solo en Chile, en quebradas y laderas con matorral. Corre por el suelo con la cola levantada y escarba con patas fuertes en busca de insectos.",
+  "en": "It lives only in Chile, in ravines and scrubby slopes. It runs on the ground with its tail cocked and digs for insects with strong feet."
+ },
+ "Mimus thenca": {
+  "es": "Imita a otras aves y mezcla sus voces con la propia. Es típica del matorral con espinos y cactus, y casi toda su población vive en Chile.",
+  "en": "It imitates other birds and mixes their voices with its own. It belongs to scrub with thorn trees and cacti, and nearly all of its population lives in Chile."
+ },
+ "Phrygilus gayi": {
+  "es": "De capucha gris y cuerpo amarillento, vive en matorrales de cordillera y baja a los valles en invierno. Come sobre todo semillas.",
+  "en": "Grey hooded and yellowish bodied, it lives in mountain scrub and comes down to the valleys in winter. It eats mostly seeds."
+ },
+ "Colaptes pitius": {
+  "es": "Su nombre imita su llamado y viene del mapudungun. A diferencia de otros carpinteros, busca gran parte de su comida en el suelo, y suele anidar en barrancos.",
+  "en": "Its Chilean name, pitío, copies its call and comes from Mapudungun. Unlike other woodpeckers it finds much of its food on the ground, and it often nests in earth banks."
+ },
+ "Eugralla paradoxa": {
+  "es": "Se mueve como un ratón entre quilas y zarzas, siempre cerca del suelo. Es gris, con flancos color canela y patas amarillas.",
+  "en": "It moves like a mouse through bamboo and brambles, always close to the ground. It is grey, with cinnamon flanks and yellow legs."
+ },
+ "Diuca diuca": {
+  "es": "Suele ser una de las primeras voces del amanecer en los campos de la zona central. Es gris con garganta blanca y se acerca sin temor a casas y jardines.",
+  "en": "Often one of the first voices at dawn in the fields of central Chile. It is grey with a white throat and comes close to houses and gardens."
+ },
+ "Glaucidium nana": {
+  "es": "Mide unos veinte centímetros y caza también de día. Dos manchas oscuras en la nuca parecen ojos, y la tradición campesina toma su canto por mal augurio.",
+  "en": "About twenty centimetres long, it also hunts by day. Two dark spots on its nape look like eyes, and country tradition hears a bad omen in its song."
+ },
+ "Curaeus curaeus": {
+  "es": "Completamente negro, anda en grupos ruidosos por bosques y campos. Come insectos, frutos y semillas, y las plumas duras de su frente lo protegen al hurgar en las plantas.",
+  "en": "Entirely black, it moves in noisy groups through woods and fields. It eats insects, fruit and seeds, and stiff feathers on its forehead protect it as it probes plants."
+ },
+ "Turdus falcklandii": {
+  "es": "Se le ve en prados y jardines tirando lombrices del suelo. Canta sobre todo al amanecer y al atardecer, y hace un nido grande de pasto y barro.",
+  "en": "Seen on lawns and in gardens, pulling worms from the ground. It sings mostly at dawn and dusk and builds a large nest of grass and mud."
+ },
+ "Elaenia albiceps": {
+  "es": "Llega en primavera, tras pasar el invierno en la zona tropical de Sudamérica, y se va a fines del verano. Come frutos y dispersa las semillas de muchas plantas del bosque.",
+  "en": "It arrives in spring after a winter in tropical South America and leaves at the end of summer. It eats fruit and spreads the seeds of many forest plants."
+ },
+ "Scytalopus magellanicus": {
+  "es": "Mide apenas unos doce centímetros y casi nunca se deja ver. Vive en quebradas húmedas y bosques, y delata su lugar repitiendo dos notas durante minutos.",
+  "en": "Barely twelve centimetres long, it is almost never seen. It lives in damp ravines and woods, and gives itself away by repeating two notes for minutes."
+ },
+ "Scelorchilus rubecula": {
+  "es": "Pasea por el suelo del bosque del sur entre quilas y helechos. Según la tradición mapuche, oírlo a la derecha anuncia un buen viaje y a la izquierda, uno malo.",
+  "en": "It walks the floor of the southern forest among bamboo and ferns. In Mapuche tradition, hearing it on the right promises a good journey, and on the left a bad one."
+ },
+ "Vanellus chilensis": {
+  "es": "Vigila los prados y grita ante cualquier intruso, de día o de noche. Tiene espolones rojos en las alas y defiende su nido en el suelo con vuelos rasantes.",
+  "en": "It watches over the fields and shouts at any intruder, by day or night. It has red spurs on its wings and defends its nest on the ground with low passes."
+ },
+ "Geranoaetus polyosoma": {
+  "es": "Su plumaje varía tanto que dos individuos pueden parecer de especies distintas. Se queda suspendido contra el viento mientras busca roedores.",
+  "en": "Its plumage varies so much that two birds can look like different species. It hangs still against the wind while it searches for rodents."
+ },
+ "Buteo albigula": {
+  "es": "Vive en bosques, sobre todo de coigües, robles y lengas, y se ve en primavera y verano. En otoño migra hacia el norte por los Andes.",
+  "en": "It lives in forests, above all of southern beech, and is seen in spring and summer. In autumn it migrates north along the Andes."
+ },
+ "Anthus hellmayri": {
+  "es": "Camina por pastizales y levanta un vuelo corto para cantar. Hay muy pocos registros en Chile, casi todos en el sur.",
+  "en": "It walks through grassland and rises on a short flight to sing. There are very few records in Chile, nearly all in the south."
+ },
+ "Theristicus melanopis": {
+  "es": "Usa su largo pico curvo para sacar larvas y lombrices de los prados. Duerme en grupos y su llamado metálico anuncia el paso de la bandada.",
+  "en": "It uses its long curved bill to pull grubs and worms from the fields. It roosts in groups, and its metallic call announces the passing flock."
+ },
+ "Gallinago magellanica": {
+  "es": "Se confunde con el pasto de los pantanos y solo vuela cuando casi la pisan. En época de cría hace vuelos nocturnos y el aire zumba entre las plumas de su cola.",
+  "en": "It melts into marsh grass and only flies when almost stepped on. In the breeding season it flies at night and the air hums through its tail feathers."
+ },
+ "Enicognathus ferrugineus": {
+  "es": "Es el loro que vive más al sur del mundo: llega a Tierra del Fuego. Anda en bandadas por bosques de lenga y araucaria, donde come semillas y yemas.",
+  "en": "The southernmost parrot in the world, reaching Tierra del Fuego. It moves in flocks through beech and araucaria forest, eating seeds and buds."
+ },
+ "Anairetes parulus": {
+  "es": "Pesa unos seis gramos y lleva un copete fino curvado hacia adelante. Busca insectos en arbustos, a menudo en pareja, desde el matorral hasta el bosque.",
+  "en": "It weighs about six grams and wears a thin crest curved forward. It looks for insects in shrubs, often in pairs, from scrubland to forest."
+ },
+ "Pseudasthenes humicola": {
+  "es": "Solo vive en Chile, en el matorral seco con espinos. Construye un nido cerrado de ramas espinosas con una entrada lateral.",
+  "en": "It lives only in Chile, in dry scrub with thorn trees. It builds a closed nest of thorny twigs with an entrance on the side."
+ },
+ "Asthenes pyrrholeuca": {
+  "es": "Habita matorrales bajos de cordillera y de la estepa patagónica. En invierno muchos migran hacia el norte, y por eso casi todos los registros son de verano.",
+  "en": "It lives in low scrub in the mountains and the Patagonian steppe. Many migrate north in winter, so nearly all records are from summer."
+ },
+ "Paroaria coronata": {
+  "es": "Viene del este de Sudamérica y llegó a Chile como ave de jaula. Su cabeza y copete rojos lo hacen inconfundible.",
+  "en": "It comes from eastern South America and reached Chile as a cage bird. Its red head and crest make it unmistakable."
+ },
+ "Veniliornis lignarius": {
+  "es": "Es el carpintero más pequeño de Chile, de unos dieciocho centímetros. Vive en bosques, parques y huertos; solo el macho tiene rojo en la nuca.",
+  "en": "The smallest woodpecker in Chile, about eighteen centimetres long. It lives in woods, parks and orchards; only the male has red on the nape."
+ },
+ "Campephilus magellanicus": {
+  "es": "Es uno de los carpinteros más grandes de Sudamérica. Necesita bosques viejos; el macho tiene la cabeza roja y la hembra, negra. Su golpe doble en los troncos se oye de lejos.",
+  "en": "One of the largest woodpeckers in South America. It needs old forest; the male has a red head and the female a black one. Its double knock on the trunks carries far."
+ },
+ "Falco sparverius": {
+  "es": "Es el halcón más pequeño del continente. Caza insectos, lagartijas y roedores, suspendido en el aire o desde un cable.",
+  "en": "The smallest falcon of the Americas. It hunts insects, lizards and rodents, hovering in the air or watching from a wire."
+ },
+ "Cistothorus platensis": {
+  "es": "Vive escondido en pastizales húmedos y juncales. Canta desde lo alto de un tallo una larga serie de notas secas y trinos.",
+  "en": "It lives hidden in damp grassland and sedges. From the top of a stem it sings a long series of dry notes and trills."
+ },
+ "Ochetorhynchus melanurus": {
+  "es": "Solo vive en Chile, en laderas rocosas de la cordillera y del norte chico. Trepa por las piedras con la cola levantada y anida en grietas.",
+  "en": "It lives only in Chile, on rocky slopes of the Andes and the near north. It climbs over the stones with its tail raised and nests in crevices."
+ },
+ "Sicalis luteola": {
+  "es": "Forma bandadas en campos y pastizales, donde come semillas. En primavera el macho sube cantando y baja planeando con las alas abiertas.",
+  "en": "It gathers in flocks in fields and grassland, where it eats seeds. In spring the male climbs while singing and glides down with open wings."
+ },
+ "Zonibyx modestus": {
+  "es": "Cría en el extremo austral y en invierno sube por la costa hacia el norte. En verano tiene el pecho rojizo con un borde negro; en invierno se vuelve pardo.",
+  "en": "It breeds in the far south and moves north along the coast in winter. In summer its breast is reddish with a black edge; in winter it turns brown."
+ },
+ "Hesperoburhinus superciliaris": {
+  "es": "Es un ave del desierto costero que en Chile solo se ve cerca de Arica. Pasa el día quieta y sale a comer al anochecer, con grandes ojos amarillos.",
+  "en": "A bird of the coastal desert, seen in Chile only near Arica. It spends the day motionless and comes out to feed at dusk, with large yellow eyes."
+ },
+ "Anarhynchus collaris": {
+  "es": "Corre por playas y orillas de ríos, se detiene de golpe y picotea insectos. Es pequeño, de unos dieciocho centímetros, con una banda negra en el pecho.",
+  "en": "It runs along beaches and river banks, stops short and pecks at insects. It is small, about eighteen centimetres, with a black band across the breast."
+ },
+ "Enicognathus leptorhynchus": {
+  "es": "Este loro vive solo en Chile. Su pico largo y fino le permite sacar los piñones de la araucaria, y anda en bandadas muy ruidosas.",
+  "en": "This parrot lives only in Chile. Its long, thin bill lets it pull out the seeds of the araucaria, and it travels in very noisy flocks."
+ },
+ "Glaucidium peruanum": {
+  "es": "En Chile vive solo en los valles y quebradas del extremo norte. Es pequeño, caza también de día y repite una serie rápida de notas.",
+  "en": "In Chile it lives only in the valleys and ravines of the far north. It is small, also hunts by day and repeats a rapid series of notes."
+ },
+ "Cinclodes patagonicus": {
+  "es": "Siempre está cerca del agua: ríos, lagos y costas. Camina entre las piedras moviendo la cola y come insectos y pequeños crustáceos.",
+  "en": "It is always near water: rivers, lakes and shores. It walks among the stones flicking its tail and eats insects and small crustaceans."
+ },
+ "Scytalopus fuscus": {
+  "es": "Solo vive en Chile. Es casi idéntico al churrín del sur, y durante años se creyó que eran la misma especie: lo que mejor los separa es el canto.",
+  "en": "It lives only in Chile. It looks almost identical to the Magellanic tapaculo, and for years they were taken for one species: song is what best tells them apart."
+ },
+ "Callipepla californica": {
+  "es": "Fue traída desde Norteamérica en el siglo XIX y hoy es común en la zona central. Anda en grupos por el suelo y ambos sexos llevan un penacho curvo.",
+  "en": "Brought from North America in the 19th century, it is now common in central Chile. It walks in groups on the ground, and both sexes wear a curved plume."
+ },
+ "Sylviorthorhynchus desmursii": {
+  "es": "Su cola mide el doble que su cuerpo y tiene solo seis plumas, finas como hilos. Vive en quilantos densos y pesa unos diez gramos.",
+  "en": "Its tail is twice as long as its body and has only six feathers, thin as threads. It lives in dense bamboo and weighs about ten grams."
+ },
+ "Pygarrhichas albogularis": {
+  "es": "Trepa troncos como un carpintero, pero no lo es: pertenece a la familia de los horneros. Usa el pico para levantar corteza y buscar insectos.",
+  "en": "It climbs trunks like a woodpecker but is not one: it belongs to the ovenbird family. It uses its bill to lift bark and look for insects."
+ },
+ "Phrygilus patagonicus": {
+  "es": "Vive en bosques del sur y sube y baja con las estaciones. Se parece al cometocino de Gay, con el dorso más oliváceo o castaño. Come semillas, frutos y néctar.",
+  "en": "It lives in southern forests and moves up and down with the seasons. It resembles the grey-hooded species, with a more olive or chestnut back. It eats seeds, fruit and nectar."
+ },
+ "Strix rufipes": {
+  "es": "Búho de bosques viejos, activo solo de noche. Caza roedores, el monito del monte e insectos, y las parejas se responden a dúo.",
+  "en": "An owl of old forests, active only at night. It hunts rodents, the small marsupial called monito del monte and insects, and pairs answer each other."
+ },
+ "Myiopsitta monachus": {
+  "es": "Es el único loro que construye nidos de ramas, a veces enormes y compartidos por muchas parejas. En Santiago se instaló a partir de aves escapadas o liberadas.",
+  "en": "The only parrot that builds nests of twigs, sometimes huge and shared by many pairs. In Santiago it settled from birds that escaped or were set free."
+ },
+ "Pyrope pyrope": {
+  "es": "Sus ojos rojos contrastan con el cuerpo gris. Espera quieto en lo alto de una rama y sale a atrapar insectos; también come frutos. Su voz es muy discreta.",
+  "en": "Its red eyes stand out against a grey body. It waits still on a high branch and darts out for insects; it also eats fruit. Its voice is very quiet."
+ },
+ "Muscisaxicola albilora": {
+  "es": "Cría en laderas y vegas de la cordillera en verano y migra al norte de los Andes en invierno. Camina erguida y corre tras los insectos.",
+  "en": "It breeds on mountain slopes and meadows in summer and migrates to the northern Andes in winter. It stands upright and runs after insects."
+ },
+ "Systellura longirostris": {
+  "es": "Caza insectos en vuelo durante la noche, con la boca muy abierta. De día descansa en el suelo, donde su plumaje la vuelve casi invisible.",
+  "en": "It hunts insects on the wing at night with its mouth wide open. By day it rests on the ground, where its plumage makes it almost invisible."
+ },
+ "Quechuavis decussata": {
+  "es": "Pariente pequeña de la gallina ciega, vive en el desierto costero de Perú y el extremo norte de Chile. Su llamado breve se repite sin pausa al anochecer.",
+  "en": "A small relative of the band-winged nightjar, it lives in the coastal desert of Peru and the far north of Chile. Its short call repeats without pause at dusk."
+ },
+ "Ardea cocoi": {
+  "es": "Es la garza más grande de Chile. Pesca inmóvil en aguas bajas y come peces, ranas, crustáceos y pequeños animales.",
+  "en": "The largest heron in Chile. It fishes motionless in shallow water and eats fish, frogs, crustaceans and small animals."
+ },
+ "Chroicocephalus maculipennis": {
+  "es": "En primavera su cabeza se vuelve café oscuro; en invierno queda blanca con una mancha junto al ojo. Vive en costas, lagos y campos arados.",
+  "en": "In spring its head turns dark brown; in winter it is white with a spot by the eye. It lives on coasts, lakes and ploughed fields."
+ },
+ "Larus dominicanus": {
+  "es": "Es la gaviota más conocida de la costa chilena. Tarda unos tres años en tener su plumaje blanco y negro, y rompe mariscos dejándolos caer sobre las rocas.",
+  "en": "The best known gull of the Chilean coast. It takes about three years to reach its black and white plumage, and breaks shellfish by dropping them on rocks."
+ },
+ "Larosterna inca": {
+  "es": "Vive solo en la costa de la corriente de Humboldt. Tiene bigotes blancos y curvos junto a un pico rojo, y anida en grietas de roqueríos y muelles.",
+  "en": "It lives only on the coast of the Humboldt Current. It has curved white moustaches beside a red bill, and nests in crevices of rocks and piers."
+ },
+ "Tachycineta leucopyga": {
+  "es": "De dorso azul brillante y rabadilla blanca, caza insectos volando bajo sobre campos y agua. Anida en huecos de árboles y techos.",
+  "en": "Glossy blue above with a white rump, it hunts insects flying low over fields and water. It nests in tree holes and under roofs."
+ },
+ "Pygochelidon cyanoleuca": {
+  "es": "No tiene la rabadilla blanca de la golondrina chilena. Anida en túneles y grietas, y las poblaciones del sur migran al norte en invierno.",
+  "en": "It lacks the white rump of the Chilean swallow. It nests in tunnels and crevices, and southern populations migrate north in winter."
+ },
+ "Petrochelidon pyrrhonota": {
+  "es": "Cría en Norteamérica, donde hace nidos de barro en acantilados y puentes. A Chile llega muy de vez en cuando, durante su invierno.",
+  "en": "It breeds in North America, where it builds mud nests on cliffs and bridges. It only rarely reaches Chile, during its winter."
+ },
+ "Passer domesticus": {
+  "es": "Llegó desde Europa a comienzos del siglo XX y vive casi siempre junto a la gente. El macho tiene garganta negra; la hembra es parda.",
+  "en": "It came from Europe in the early 20th century and nearly always lives beside people. The male has a black throat; the female is brown."
+ },
+ "Falco peregrinus": {
+  "es": "Es el animal más rápido del mundo: en picada supera los 300 km/h. Caza aves en vuelo y vive tanto en acantilados como en ciudades.",
+  "en": "The fastest animal in the world: it dives at over 300 km/h. It hunts birds in flight and lives on cliffs as well as in cities."
+ },
+ "Nycticorax nycticorax": {
+  "es": "Pasa el día dormido en los árboles y sale a pescar al anochecer. Su graznido ronco se oye de noche cuando vuela sobre la ciudad.",
+  "en": "It spends the day asleep in trees and goes fishing at dusk. Its hoarse croak is heard at night as it flies over the city."
+ },
+ "Podiceps major": {
+  "es": "Es el zambullidor más grande del mundo. Bucea para pescar en lagos y en el mar, y su lamento largo se oye a gran distancia.",
+  "en": "The largest grebe in the world. It dives for fish in lakes and at sea, and its long wail carries a great distance."
+ },
+ "Pteroptochos castaneus": {
+  "es": "Escarba el suelo del bosque con patas grandes y casi nunca vuela. Tiene la garganta castaña, y vive más al norte que el hued-hued del sur.",
+  "en": "It scratches the forest floor with large feet and hardly ever flies. Its throat is chestnut, and it lives farther north than the black-throated huet-huet."
+ },
+ "Pteroptochos tarnii": {
+  "es": "Su nombre imita su llamado de alarma. Vive en bosques húmedos, anida en túneles y se oye mucho más de lo que se ve.",
+  "en": "Its name, hued-hued, copies its alarm call. It lives in wet forest, nests in tunnels and is heard far more often than seen."
+ },
+ "Spinus barbatus": {
+  "es": "El macho lleva corona y garganta negras. Anda en bandadas inquietas y come semillas, muchas de cardo; su canto es un gorjeo largo y rápido.",
+  "en": "The male has a black crown and throat. It moves in restless flocks and eats seeds, many of them from thistles; its song is a long, quick twitter."
+ },
+ "Tyto furcata": {
+  "es": "Vuela sin ruido y ubica a los ratones de oído, incluso a oscuras. No ulula: grita. Vive en graneros, campanarios y árboles huecos.",
+  "en": "It flies without a sound and finds mice by ear, even in the dark. It does not hoot, it screams. It lives in barns, bell towers and hollow trees."
+ },
+ "Leistes bellicosus": {
+  "es": "Pariente de la loica, en Chile vive en valles y oasis del norte. El macho canta desde un poste o en un vuelo corto.",
+  "en": "A relative of the long-tailed meadowlark, in Chile it lives in northern valleys and oases. The male sings from a post or on a short flight."
+ },
+ "Geositta rufipennis": {
+  "es": "Vive en laderas pedregosas y áridas de la cordillera. Corre entre las rocas y anida al fondo de un túnel o una grieta.",
+  "en": "It lives on stony, dry mountain slopes. It runs among the rocks and nests at the end of a tunnel or crevice."
+ },
+ "Asio flammeus": {
+  "es": "A diferencia de otros búhos, caza a menudo a la luz del día, volando bajo sobre pastizales y vegas. Anida en el suelo.",
+  "en": "Unlike most owls it often hunts in daylight, flying low over grassland and marshes. It nests on the ground."
+ },
+ "Columba livia": {
+  "es": "Desciende de palomas domésticas traídas de Europa, que a su vez vienen de aves de acantilado. Por eso las cornisas le quedan tan bien.",
+  "en": "It descends from domestic pigeons brought from Europe, which in turn come from cliff birds. That is why ledges suit it so well."
+ },
+ "Zenaida meloda": {
+  "es": "Vivía en los valles del extremo norte y se ha extendido hacia el sur por ciudades y campos. Tiene un anillo azul alrededor del ojo.",
+  "en": "It lived in the valleys of the far north and has spread south through towns and farmland. It has a blue ring around the eye."
+ },
+ "Anas georgica": {
+  "es": "Es uno de los patos más comunes de Chile, de pico amarillo y cola en punta. Come plantas acuáticas y semillas en lagunas y esteros.",
+  "en": "One of the commonest ducks in Chile, with a yellow bill and a pointed tail. It eats water plants and seeds in lagoons and streams."
+ },
+ "Mareca sibilatrix": {
+  "es": "Macho y hembra se parecen, algo raro entre los patos, y el macho ayuda a cuidar a las crías. En vez de graznar, silba.",
+  "en": "Male and female look alike, which is unusual in ducks, and the male helps look after the young. Instead of quacking, it whistles."
+ },
+ "Athene cunicularia": {
+  "es": "Vive en cuevas en el suelo y se le ve de día parado junto a la entrada. Come insectos, arañas y roedores.",
+  "en": "It lives in burrows in the ground and is seen by day standing at the entrance. It eats insects, spiders and rodents."
+ },
+ "Attagis gayi": {
+  "es": "Parece una perdiz, pero es pariente de los chorlos. Vive sobre los límites de la vegetación de la cordillera, donde come plantas en cojín.",
+  "en": "It looks like a partridge but is related to the plovers. It lives high in the Andes, near the limit of vegetation, and eats cushion plants."
+ },
+ "Himantopus mexicanus": {
+  "es": "Tiene patas rojas muy largas, que le permiten comer donde otras aves no alcanzan. Cuando alguien se acerca al nido, ladra sin parar.",
+  "en": "Its very long red legs let it feed where other birds cannot reach. When someone comes near the nest it barks without rest."
+ },
+ "Parabuteo unicinctus": {
+  "es": "Puede cazar en grupo, algo raro entre las rapaces. Vive en matorrales, campos y ciudades, y es muy apreciado en cetrería.",
+  "en": "It can hunt in groups, which is rare among birds of prey. It lives in scrub, farmland and cities, and falconers prize it."
+ },
+ "Sephanoides sephaniodes": {
+  "es": "Poliniza muchas plantas del bosque del sur, como el copihue y el chilco. En invierno muchos suben a la zona central. La corona del macho brilla como fuego.",
+  "en": "It pollinates many plants of the southern forest, such as the copihue and the fuchsia. In winter many move to central Chile. The male's crown glows like fire."
+ },
+ "Rhodopis vesper": {
+  "es": "Vive en valles, jardines y oasis del desierto. Tiene el pico largo y curvo, y el macho luce una garganta violeta.",
+  "en": "It lives in valleys, gardens and desert oases. It has a long curved bill, and the male shows a violet throat."
+ },
+ "Patagona gigas": {
+  "es": "Es uno de los picaflores más grandes del mundo, de unos veinte centímetros. Llega a Chile en primavera y en otoño vuela a los Andes de más al norte.",
+  "en": "One of the largest hummingbirds in the world, about twenty centimetres long. It reaches Chile in spring and in autumn flies to the Andes farther north."
+ },
+ "Laterallus jamaicensis": {
+  "es": "Del tamaño de un ratón, vive oculto en pantanos y casi nadie lo ve: en Chile hay muy pocos registros. A nivel mundial está en peligro por la pérdida de humedales.",
+  "en": "The size of a mouse, it lives hidden in marshes and almost nobody sees it: there are very few records in Chile. It is endangered worldwide as wetlands disappear."
+ },
+ "Pardirallus sanguinolentus": {
+  "es": "Camina entre juncos y totoras moviendo la cola. Tiene el pico verde con una mancha roja en la base, y grita a dúo al amanecer y al atardecer.",
+  "en": "It walks among reeds and rushes flicking its tail. Its bill is green with a red spot at the base, and pairs scream together at dawn and dusk."
+ },
+ "Haematopus palliatus": {
+  "es": "Abre machas y almejas con su pico rojo, plano como un cuchillo. Anida directamente en la arena, donde los vehículos y los perros son su mayor amenaza.",
+  "en": "It opens clams with a red bill, flat as a knife. It nests straight on the sand, where vehicles and dogs are its greatest threat."
+ },
+ "Haematopus ater": {
+  "es": "Vive en costas rocosas, donde despega lapas y choritos con el pico. Es completamente oscuro, salvo el pico rojo y las patas claras.",
+  "en": "It lives on rocky coasts, where it prises off limpets and mussels with its bill. It is entirely dark except for its red bill and pale legs."
+ },
+ "Tringa melanoleuca": {
+  "es": "Cría en Canadá y Alaska y pasa el verano austral en Chile. Es el primero en dar la alarma en el humedal, con tres o cuatro silbidos fuertes.",
+  "en": "It breeds in Canada and Alaska and spends the southern summer in Chile. It is the first to raise the alarm in a wetland, with three or four loud whistles."
+ },
+ "Oressochen melanopterus": {
+  "es": "Vive junto a lagunas y bofedales de la cordillera, casi siempre en pareja. Come pasto y casi nunca nada.",
+  "en": "It lives by lagoons and high Andean bogs, almost always in pairs. It eats grass and hardly ever swims."
+ },
+ "Rhopospina alaudina": {
+  "es": "El macho es gris plomo con el pico amarillo y una banda blanca en la cola. Canta en vuelo: sube y baja planeando sobre laderas secas.",
+  "en": "The male is lead grey with a yellow bill and a white band on the tail. It sings in flight, rising and gliding down over dry slopes."
+ },
+ "Vanellus resplendens": {
+  "es": "Reemplaza al queltehue en el altiplano, sobre los 3.000 metros. Vive en bofedales y pastizales, y grita igual de fuerte.",
+  "en": "It takes the place of the southern lapwing on the high plateau, above 3,000 metres. It lives in bogs and grassland and shouts just as loudly."
+ },
+ "Arenaria interpres": {
+  "es": "Da vuelta piedras y algas con el pico para encontrar comida. Cría en el Ártico y llega a pasar el verano en las costas de Chile.",
+  "en": "It turns over stones and seaweed with its bill to find food. It breeds in the Arctic and comes to spend the summer on the coasts of Chile."
+ },
+ "Phytotoma rara": {
+  "es": "Corta hojas, brotes y frutos con un pico de borde aserrado. Su voz es única: un crujido grave, como una rama que se quiebra.",
+  "en": "It cuts leaves, buds and fruit with a saw-edged bill. Its voice is like no other: a low creak, like a branch about to break."
+ },
+ "Tachuris rubrigastra": {
+  "es": "Lleva negro, amarillo, verde, azul, blanco y rojo en apenas once centímetros. Vive entre totoras y teje un nido en forma de copa sujeto a un tallo.",
+  "en": "It wears black, yellow, green, blue, white and red in barely eleven centimetres. It lives among reeds and weaves a cup-shaped nest fixed to a stem."
+ },
+ "Fulica armillata": {
+  "es": "Se distingue por el escudo amarillo con una mancha roja entre el pico y la frente. Bucea por plantas acuáticas y hace nidos flotantes.",
+  "en": "It is told by a yellow shield with a red mark between bill and forehead. It dives for water plants and builds floating nests."
+ },
+ "Fulica rufifrons": {
+  "es": "Tiene el escudo de la frente rojo oscuro y terminado en punta. Es más tímida que otras taguas y se queda cerca de los juncos.",
+  "en": "The shield on its forehead is dark red and ends in a point. It is shyer than other coots and stays close to the reeds."
+ },
+ "Leptasthenura aegithaloides": {
+  "es": "Pequeño y de cola larga, se cuelga de las ramas para buscar insectos, a menudo cabeza abajo. Ocupa huecos o nidos viejos de otras aves.",
+  "en": "Small and long tailed, it hangs from branches to look for insects, often upside down. It uses holes or the old nests of other birds."
+ },
+ "Daptrius chimango": {
+  "es": "Come de todo: insectos, lombrices, carroña y basura. Sigue a los arados, vive en campos y ciudades, y su grito es de los más oídos del sur.",
+  "en": "It eats everything: insects, worms, carrion and rubbish. It follows ploughs, lives in farmland and cities, and its cry is one of the most heard in the south."
+ },
+ "Patagioenas araucana": {
+  "es": "Paloma grande y rojiza de los bosques del sur, con una franja blanca en la nuca. A mediados del siglo XX casi desapareció por una enfermedad y luego se recuperó.",
+  "en": "A large reddish pigeon of the southern forests, with a white bar on its nape. In the mid 20th century disease almost wiped it out, and it later recovered."
+ },
+ "Columbina picui": {
+  "es": "Mide unos dieciocho centímetros y camina en parejas por plazas y patios. Al volar muestra una franja blanca en el ala.",
+  "en": "About eighteen centimetres long, it walks in pairs around squares and yards. In flight it shows a white bar on the wing."
+ },
+ "Phleocryptes melanops": {
+  "es": "Se oye en los totorales como una máquina que hace clic sin parar. Teje un nido cerrado de hojas húmedas que al secarse queda duro.",
+  "en": "In the reed beds it sounds like a machine that never stops clicking. It weaves a closed nest of wet leaves that dries hard."
+ },
+ "Caracara plancus": {
+  "es": "Pariente de los halcones que prefiere caminar. Come carroña y presas pequeñas, y echa la cabeza atrás al llamar.",
+  "en": "A relative of the falcons that prefers to walk. It eats carrion and small prey, and throws its head back as it calls."
+ },
+ "Cyanoliseus patagonus": {
+  "es": "Es el loro más grande de Chile. Excava túneles en barrancos para anidar en colonias; la captura y la caza lo hicieron desaparecer de gran parte del país.",
+  "en": "The largest parrot in Chile. It digs tunnels in cliffs to nest in colonies; trapping and hunting erased it from much of the country."
+ },
+ "Agelasticus thilius": {
+  "es": "El macho es negro con hombros amarillos, que muestra al cantar entre las totoras. Su nombre imita su voz.",
+  "en": "The male is black with yellow shoulders, which he shows as he sings among the reeds. Its Chilean name, trile, copies its voice."
+ },
+ "Bubo magellanicus": {
+  "es": "Es el búho más grande de Chile, con dos penachos sobre los ojos. Su nombre imita su voz: dos golpes graves y un ronroneo.",
+  "en": "The largest owl in Chile, with two tufts above its eyes. Its name, tucúquere, copies its voice: two deep hoots and a purr."
+ },
+ "Pteroptochos megapodius": {
+  "es": "Solo vive en Chile, en laderas con matorral. Prefiere correr a volar y excava túneles para anidar; su canto baja de tono como si se cansara.",
+  "en": "It lives only in Chile, on scrubby slopes. It would rather run than fly and digs tunnels to nest; its song drops in pitch as if it were tiring."
+ },
+ "Metriopelia melanoptera": {
+  "es": "Paloma de la cordillera que baja a los valles en invierno. Una mancha anaranjada bajo el ojo y las alas negras la distinguen.",
+  "en": "A dove of the high Andes that comes down to the valleys in winter. An orange patch below the eye and black wings set it apart."
+ },
+ "Colorhamphus parvirostris": {
+  "es": "Pasa el verano en los bosques del sur y sube a la zona central en invierno, al revés de casi todos sus parientes. Su silbido largo y triste la delata.",
+  "en": "It spends the summer in southern forests and moves to central Chile in winter, the reverse of nearly all its relatives. A long sad whistle gives it away."
+ },
+ "Rhopospina fruticeti": {
+  "es": "El macho tiene el pico amarillo y el pecho negro. Canta desde un arbusto o en vuelo, en laderas de cordillera, y baja al valle en invierno.",
+  "en": "The male has a yellow bill and a black breast. It sings from a shrub or in flight on mountain slopes and comes down to the valleys in winter."
+ },
+ "Numenius hudsonicus": {
+  "es": "Cría en el Ártico y vuela miles de kilómetros hasta las costas de Chile. Con su pico curvo saca cangrejos de sus cuevas.",
+  "en": "It breeds in the Arctic and flies thousands of kilometres to the coasts of Chile. With its curved bill it pulls crabs from their burrows."
+ },
+ "Turdus chiguanco": {
+  "es": "Es el zorzal de los valles y oasis del norte, más oscuro que el del resto del país. Come frutos, insectos y lombrices.",
+  "en": "The thrush of the northern valleys and oases, darker than the one found in the rest of the country. It eats fruit, insects and worms."
+ },
+ "Geranoaetus melanoleucus": {
+  "es": "Es la mayor de las águilas de Chile. Planea sobre cerros con alas muy anchas y cola corta, y caza conejos y roedores.",
+  "en": "The largest eagle in Chile. It soars over the hills on very broad wings and a short tail, and hunts rabbits and rodents."
+ },
+ "Sicalis flaveola": {
+  "es": "Su cara anaranjada lo distingue de otros chirihues. En Chile hay pocos registros, casi todos en el sur.",
+  "en": "Its orange face sets it apart from other yellow finches. There are few records in Chile, nearly all in the south."
+ }
+}

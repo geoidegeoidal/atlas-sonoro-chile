@@ -1,0 +1,3850 @@
+{
+ "Molothrus bonariensis": {
+  "english": "Shiny Cowbird",
+  "family": "Icteridae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "introduced",
+  "months": [
+   104,
+   58,
+   37,
+   42,
+   56,
+   58,
+   80,
+   122,
+   203,
+   234,
+   252,
+   202
+  ],
+  "seen": 1448,
+  "reach": [
+   -29.9,
+   -39.0
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/158695164/medium.jpg",
+   "credit": "(c) eduardovieira17, some rights reserved (CC BY-NC), uploaded by eduardovieira17"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Molothrus_bonariensis",
+   "en": "https://en.wikipedia.org/wiki/Shiny_cowbird"
+  }
+ },
+ "Leistes loyca": {
+  "english": "Long-tailed Meadowlark",
+  "family": "Icteridae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   209,
+   243,
+   193,
+   201,
+   203,
+   197,
+   234,
+   289,
+   343,
+   331,
+   341,
+   212
+  ],
+  "seen": 2996,
+  "reach": [
+   -30.1,
+   -51.1
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27347/medium.jpg",
+   "credit": "(c) Nestor Galina, some rights reserved (CC BY)"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Leistes_loyca",
+   "en": "https://en.wikipedia.org/wiki/Long-tailed_meadowlark"
+  }
+ },
+ "Zonotrichia capensis": {
+  "english": "Rufous-collared Sparrow",
+  "family": "Passerellidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   351,
+   283,
+   242,
+   174,
+   184,
+   235,
+   228,
+   394,
+   553,
+   710,
+   698,
+   484
+  ],
+  "seen": 4536,
+  "reach": [
+   -26.4,
+   -51.7
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112061150/medium.jpeg",
+   "credit": "(c) Esteban Poveda, some rights reserved (CC BY), uploaded by Esteban Poveda"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Zonotrichia_capensis",
+   "en": "https://en.wikipedia.org/wiki/Rufous-collared_sparrow"
+  }
+ },
+ "Troglodytes musculus": {
+  "english": "Southern House Wren",
+  "family": "Troglodytidae",
+  "order": "Passeriformes",
+  "iucn": null,
+  "chile": null,
+  "origin": "native",
+  "months": [
+   141,
+   123,
+   102,
+   90,
+   104,
+   87,
+   105,
+   140,
+   219,
+   262,
+   283,
+   221
+  ],
+  "seen": 1877,
+  "reach": [
+   -29.6,
+   -51.1
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2074835/medium.jpg",
+   "credit": "(c) elhoffa, some rights reserved (CC BY-NC)"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Troglodytes_musculus",
+   "en": "https://en.wikipedia.org/wiki/Southern_house_wren"
+  }
+ },
+ "Aphrastura spinicauda": {
+  "english": "Thorn-tailed Rayadito",
+  "family": "Furnariidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   116,
+   163,
+   104,
+   79,
+   52,
+   50,
+   48,
+   67,
+   80,
+   103,
+   130,
+   131
+  ],
+  "seen": 1123,
+  "reach": [
+   -33.0,
+   -53.7
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33114942/medium.jpg",
+   "credit": "(c) Ken Chamberlain, some rights reserved (CC BY-NC), uploaded by Ken Chamberlain"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Aphrastura_spinicauda",
+   "en": "https://en.wikipedia.org/wiki/Thorn-tailed_rayadito"
+  }
+ },
+ "Scelorchilus albicollis": {
+  "english": "White-throated Tapaculo",
+  "family": "Rhinocryptidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "endemic",
+  "months": [
+   24,
+   19,
+   16,
+   19,
+   9,
+   14,
+   10,
+   16,
+   30,
+   49,
+   23,
+   24
+  ],
+  "seen": 253,
+  "reach": [
+   -25.1,
+   -33.4
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12077411/medium.jpg",
+   "credit": "(c) Nico, some rights reserved (CC BY-NC), uploaded by Nico"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Scelorchilus_albicollis",
+   "en": "https://en.wikipedia.org/wiki/White-throated_tapaculo"
+  }
+ },
+ "Mimus thenca": {
+  "english": "Chilean Mockingbird",
+  "family": "Mimidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   269,
+   301,
+   236,
+   224,
+   265,
+   239,
+   293,
+   347,
+   444,
+   424,
+   401,
+   311
+  ],
+  "seen": 3754,
+  "reach": [
+   -29.9,
+   -39.9
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/82631517/medium.jpg",
+   "credit": "(c) Javier Gross, some rights reserved (CC BY-NC), uploaded by Javier Gross"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Mimus_thenca",
+   "en": "https://en.wikipedia.org/wiki/Chilean_mockingbird"
+  }
+ },
+ "Phrygilus gayi": {
+  "english": "Gray-hooded Sierra-Finch",
+  "family": "Thraupidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   143,
+   102,
+   102,
+   94,
+   107,
+   101,
+   110,
+   118,
+   132,
+   154,
+   198,
+   171
+  ],
+  "seen": 1532,
+  "reach": [
+   -27.6,
+   -51.0
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/114640498/medium.jpeg",
+   "credit": "(c) Jan Ebr &amp; Ivana Ebrová, some rights reserved (CC BY), uploaded by Jan Ebr &amp; Ivana Ebrová"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Phrygilus_gayi",
+   "en": "https://en.wikipedia.org/wiki/Grey-hooded_sierra_finch"
+  }
+ },
+ "Colaptes pitius": {
+  "english": "Chilean Flicker",
+  "family": "Picidae",
+  "order": "Piciformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   117,
+   122,
+   86,
+   81,
+   58,
+   60,
+   57,
+   58,
+   75,
+   52,
+   84,
+   116
+  ],
+  "seen": 966,
+  "reach": [
+   -33.3,
+   -51.1
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/182334499/medium.jpg",
+   "credit": "(c) Eduardo Muñoz Orellana, some rights reserved (CC BY-NC), uploaded by Eduardo Muñoz Orellana"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Colaptes_pitius",
+   "en": "https://en.wikipedia.org/wiki/Chilean_flicker"
+  }
+ },
+ "Eugralla paradoxa": {
+  "english": "Ochre-flanked Tapaculo",
+  "family": "Rhinocryptidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   7,
+   11,
+   7,
+   3,
+   2,
+   3,
+   3,
+   4,
+   5,
+   11,
+   12,
+   13
+  ],
+  "seen": 81,
+  "reach": [
+   -36.6,
+   -42.7
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/207267611/medium.jpeg",
+   "credit": "(c) Phyllis Tebbs Carrasco, some rights reserved (CC BY-NC), uploaded by Phyllis Tebbs Carrasco"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Eugralla_paradoxa",
+   "en": "https://en.wikipedia.org/wiki/Ochre-flanked_tapaculo"
+  }
+ },
+ "Diuca diuca": {
+  "english": "Diuca Finch",
+  "family": "Thraupidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   233,
+   198,
+   130,
+   158,
+   147,
+   155,
+   200,
+   211,
+   293,
+   360,
+   334,
+   269
+  ],
+  "seen": 2688,
+  "reach": [
+   -27.1,
+   -38.9
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/894856/medium.JPG",
+   "credit": "(c) Carmelo López Abad, some rights reserved (CC BY-NC), uploaded by Carmelo López Abad"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Diuca_diuca",
+   "en": "https://en.wikipedia.org/wiki/Diuca_finch"
+  }
+ },
+ "Glaucidium nana": {
+  "english": "Austral Pygmy-Owl",
+  "family": "Strigidae",
+  "order": "Strigiformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   87,
+   81,
+   89,
+   91,
+   86,
+   87,
+   113,
+   92,
+   79,
+   67,
+   56,
+   62
+  ],
+  "seen": 990,
+  "reach": [
+   -32.7,
+   -51.1
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/90204178/medium.jpg",
+   "credit": "(c) Pablo Moreno Vallejos, some rights reserved (CC BY-NC), uploaded by Pablo Moreno Vallejos"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Glaucidium_nana",
+   "en": "https://en.wikipedia.org/wiki/Austral_pygmy_owl"
+  }
+ },
+ "Curaeus curaeus": {
+  "english": "Austral Blackbird",
+  "family": "Icteridae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   146,
+   135,
+   152,
+   123,
+   86,
+   113,
+   121,
+   191,
+   224,
+   241,
+   219,
+   199
+  ],
+  "seen": 1950,
+  "reach": [
+   -32.9,
+   -51.1
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/35617692/medium.jpeg",
+   "credit": "(c) Rigoberto Yáñez, some rights reserved (CC BY-NC), uploaded by Rigoberto Yáñez"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Curaeus_curaeus",
+   "en": "https://en.wikipedia.org/wiki/Austral_blackbird"
+  }
+ },
+ "Turdus falcklandii": {
+  "english": "Austral Thrush",
+  "family": "Turdidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   452,
+   282,
+   233,
+   198,
+   215,
+   254,
+   293,
+   278,
+   383,
+   558,
+   620,
+   551
+  ],
+  "seen": 4317,
+  "reach": [
+   -30.0,
+   -51.3
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27851070/medium.jpg",
+   "credit": "(c) vetfred, some rights reserved (CC BY-NC)"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Turdus_falcklandii",
+   "en": "https://en.wikipedia.org/wiki/Austral_thrush"
+  }
+ },
+ "Elaenia albiceps": {
+  "english": "White-crested Elaenia",
+  "family": "Tyrannidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   310,
+   298,
+   72,
+   13,
+   4,
+   1,
+   2,
+   6,
+   65,
+   258,
+   325,
+   284
+  ],
+  "seen": 1638,
+  "reach": [
+   -30.7,
+   -51.0
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171081883/medium.jpg",
+   "credit": "(c) Steve Bentsen, some rights reserved (CC BY-NC), uploaded by Steve Bentsen"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Elaenia_albiceps",
+   "en": "https://en.wikipedia.org/wiki/White-crested_elaenia"
+  }
+ },
+ "Scytalopus magellanicus": {
+  "english": "Magellanic Tapaculo",
+  "family": "Rhinocryptidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   22,
+   26,
+   11,
+   10,
+   4,
+   1,
+   0,
+   0,
+   4,
+   13,
+   12,
+   21
+  ],
+  "seen": 124,
+  "reach": [
+   -33.3,
+   -51.0
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/185643942/medium.jpg",
+   "credit": "(c) andresamenabar, some rights reserved (CC BY-NC)"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Scytalopus_magellanicus",
+   "en": "https://en.wikipedia.org/wiki/Magellanic_tapaculo"
+  }
+ },
+ "Scelorchilus rubecula": {
+  "english": "Chucao Tapaculo",
+  "family": "Rhinocryptidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   144,
+   205,
+   78,
+   73,
+   21,
+   17,
+   20,
+   16,
+   34,
+   45,
+   35,
+   72
+  ],
+  "seen": 760,
+  "reach": [
+   -36.9,
+   -46.5
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37907084/medium.jpg",
+   "credit": "(c) pedro vargas, some rights reserved (CC BY-NC), uploaded by pedro vargas"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Scelorchilus_rubecula",
+   "en": "https://en.wikipedia.org/wiki/Chucao_tapaculo"
+  }
+ },
+ "Vanellus chilensis": {
+  "english": "Southern Lapwing",
+  "family": "Charadriidae",
+  "order": "Charadriiformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   457,
+   463,
+   337,
+   204,
+   213,
+   181,
+   221,
+   348,
+   611,
+   573,
+   620,
+   518
+  ],
+  "seen": 4746,
+  "reach": [
+   -29.9,
+   -53.1
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/625790510/medium.jpg",
+   "credit": "(c) Eloy Núñez, some rights reserved (CC BY-NC), uploaded by Eloy Núñez"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Vanellus_chilensis",
+   "en": "https://en.wikipedia.org/wiki/Southern_lapwing"
+  }
+ },
+ "Geranoaetus polyosoma": {
+  "english": "Variable Hawk",
+  "family": "Accipitridae",
+  "order": "Accipitriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   228,
+   209,
+   142,
+   127,
+   112,
+   109,
+   141,
+   161,
+   191,
+   255,
+   204,
+   204
+  ],
+  "seen": 2083,
+  "reach": [
+   -20.7,
+   -39.7
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/12113090/medium.jpg",
+   "credit": "(c) Nico, some rights reserved (CC BY-NC), uploaded by Nico"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Geranoaetus_polyosoma",
+   "en": "https://en.wikipedia.org/wiki/Variable_hawk"
+  }
+ },
+ "Buteo albigula": {
+  "english": "White-throated Hawk",
+  "family": "Accipitridae",
+  "order": "Accipitriformes",
+  "iucn": "LC",
+  "chile": "NT",
+  "origin": "native",
+  "months": [
+   15,
+   14,
+   14,
+   12,
+   4,
+   1,
+   2,
+   2,
+   1,
+   21,
+   8,
+   13
+  ],
+  "seen": 107,
+  "reach": [
+   -30.7,
+   -44.4
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165648956/medium.jpeg",
+   "credit": "(c) Fredy Ramón C., some rights reserved (CC BY-NC), uploaded by Fredy Ramón C."
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Buteo_albigula",
+   "en": "https://en.wikipedia.org/wiki/White-throated_hawk"
+  }
+ },
+ "Anthus hellmayri": {
+  "english": "Hellmayr's Pipit",
+  "family": "Motacillidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   2,
+   1,
+   1,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   3,
+   1,
+   6
+  ],
+  "seen": 15,
+  "reach": [
+   -36.8,
+   -43.7
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32742912/medium.jpg",
+   "credit": "(c) RAP, some rights reserved (CC BY), uploaded by RAP"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Anthus_hellmayri",
+   "en": "https://en.wikipedia.org/wiki/Hellmayr%27s_pipit"
+  }
+ },
+ "Theristicus melanopis": {
+  "english": "Black-faced Ibis",
+  "family": "Threskiornithidae",
+  "order": "Pelecaniformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   291,
+   287,
+   164,
+   92,
+   67,
+   54,
+   80,
+   117,
+   200,
+   236,
+   332,
+   349
+  ],
+  "seen": 2269,
+  "reach": [
+   -30.0,
+   -53.4
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351319399/medium.jpg",
+   "credit": "(c) By.Ulises, some rights reserved (CC BY-NC), uploaded by By.Ulises"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Theristicus_melanopis",
+   "en": "https://en.wikipedia.org/wiki/Black-faced_ibis"
+  }
+ },
+ "Gallinago magellanica": {
+  "english": "Magellanic Snipe",
+  "family": "Scolopacidae",
+  "order": "Charadriiformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   55,
+   52,
+   29,
+   25,
+   11,
+   13,
+   15,
+   16,
+   17,
+   22,
+   54,
+   46
+  ],
+  "seen": 355,
+  "reach": [
+   -29.9,
+   -53.7
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/351154639/medium.jpg",
+   "credit": "(c) Brendan Murtha, some rights reserved (CC BY-NC), uploaded by Brendan Murtha"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Gallinago_magellanica",
+   "en": "https://en.wikipedia.org/wiki/Magellanic_snipe"
+  }
+ },
+ "Enicognathus ferrugineus": {
+  "english": "Austral Parakeet",
+  "family": "Psittacidae",
+  "order": "Psittaciformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   75,
+   81,
+   76,
+   45,
+   38,
+   25,
+   50,
+   40,
+   64,
+   77,
+   90,
+   68
+  ],
+  "seen": 729,
+  "reach": [
+   -35.5,
+   -53.2
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/198371508/medium.jpeg",
+   "credit": "(c) Nicolas Olejnik, some rights reserved (CC BY), uploaded by Nicolas Olejnik"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Enicognathus_ferrugineus",
+   "en": "https://en.wikipedia.org/wiki/Austral_parakeet"
+  }
+ },
+ "Anairetes parulus": {
+  "english": "Tufted Tit-Tyrant",
+  "family": "Tyrannidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   131,
+   126,
+   94,
+   117,
+   150,
+   157,
+   144,
+   119,
+   135,
+   148,
+   136,
+   157
+  ],
+  "seen": 1614,
+  "reach": [
+   -29.9,
+   -45.4
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/26444607/medium.jpeg",
+   "credit": "no rights reserved, uploaded by Diego Carús"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Anairetes_parulus",
+   "en": "https://en.wikipedia.org/wiki/Tufted_tit-tyrant"
+  }
+ },
+ "Pseudasthenes humicola": {
+  "english": "Dusky-tailed Canastero",
+  "family": "Furnariidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "endemic",
+  "months": [
+   24,
+   19,
+   19,
+   21,
+   9,
+   14,
+   10,
+   13,
+   20,
+   25,
+   26,
+   29
+  ],
+  "seen": 229,
+  "reach": [
+   -29.6,
+   -34.3
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/123743479/medium.jpg",
+   "credit": "(c) Ariel Cabrera Foix, some rights reserved (CC BY-NC-SA), uploaded by Ariel Cabrera Foix"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Pseudasthenes_humicola",
+   "en": "https://en.wikipedia.org/wiki/Dusky-tailed_canastero"
+  }
+ },
+ "Asthenes pyrrholeuca": {
+  "english": "Sharp-billed Canastero",
+  "family": "Furnariidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   12,
+   2,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   1,
+   0,
+   3,
+   8
+  ],
+  "seen": 27,
+  "reach": [
+   -33.3,
+   -50.8
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/142753495/medium.jpeg",
+   "credit": "(c) Daniel, some rights reserved (CC BY-NC), uploaded by Daniel"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Asthenes_pyrrholeuca",
+   "en": "https://en.wikipedia.org/wiki/Sharp-billed_canastero"
+  }
+ },
+ "Paroaria coronata": {
+  "english": "Red-crested Cardinal",
+  "family": "Thraupidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "introduced",
+  "months": [
+   0,
+   4,
+   4,
+   0,
+   0,
+   2,
+   1,
+   5,
+   1,
+   6,
+   3,
+   3
+  ],
+  "seen": 29,
+  "reach": [
+   -27.4,
+   -33.5
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/313854459/medium.jpg",
+   "credit": "(c) GUSTAVO PASCUAS, some rights reserved (CC BY-NC), uploaded by GUSTAVO PASCUAS"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Paroaria_coronata",
+   "en": "https://en.wikipedia.org/wiki/Red-crested_cardinal"
+  }
+ },
+ "Veniliornis lignarius": {
+  "english": "Striped Woodpecker",
+  "family": "Picidae",
+  "order": "Piciformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   114,
+   114,
+   78,
+   88,
+   81,
+   76,
+   104,
+   94,
+   101,
+   96,
+   120,
+   128
+  ],
+  "seen": 1194,
+  "reach": [
+   -31.9,
+   -47.1
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/516273204/medium.jpg",
+   "credit": "(c) Carlos Espinoza Tapia, some rights reserved (CC BY-NC), uploaded by Carlos Espinoza Tapia"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Veniliornis_lignarius",
+   "en": "https://en.wikipedia.org/wiki/Striped_woodpecker"
+  }
+ },
+ "Campephilus magellanicus": {
+  "english": "Magellanic Woodpecker",
+  "family": "Picidae",
+  "order": "Piciformes",
+  "iucn": "LC",
+  "chile": "NT",
+  "origin": "native",
+  "months": [
+   174,
+   193,
+   112,
+   62,
+   47,
+   12,
+   23,
+   28,
+   48,
+   96,
+   137,
+   145
+  ],
+  "seen": 1077,
+  "reach": [
+   -35.6,
+   -51.3
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/48405/medium.jpg",
+   "credit": "(c) Liam Quinn, some rights reserved (CC BY-SA)"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Campephilus_magellanicus",
+   "en": "https://en.wikipedia.org/wiki/Magellanic_woodpecker"
+  }
+ },
+ "Falco sparverius": {
+  "english": "American Kestrel",
+  "family": "Falconidae",
+  "order": "Falconiformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   148,
+   156,
+   137,
+   119,
+   153,
+   115,
+   145,
+   112,
+   122,
+   106,
+   117,
+   145
+  ],
+  "seen": 1575,
+  "reach": [
+   -29.9,
+   -51.0
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/75920359/medium.jpg",
+   "credit": "(c) Jonathan Eisen, some rights reserved (CC BY), uploaded by Jonathan Eisen"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Falco_sparverius",
+   "en": "https://en.wikipedia.org/wiki/American_kestrel"
+  }
+ },
+ "Cistothorus platensis": {
+  "english": "Grass Wren",
+  "family": "Troglodytidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   21,
+   18,
+   7,
+   5,
+   7,
+   7,
+   11,
+   13,
+   23,
+   50,
+   31,
+   24
+  ],
+  "seen": 217,
+  "reach": [
+   -30.0,
+   -53.1
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/107287092/medium.jpeg",
+   "credit": "(c) Attila Steiner, some rights reserved (CC BY-NC), uploaded by Attila Steiner"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Cistothorus_platensis",
+   "en": "https://en.wikipedia.org/wiki/Grass_wren"
+  }
+ },
+ "Ochetorhynchus melanurus": {
+  "english": "Crag Chilia",
+  "family": "Furnariidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "endemic",
+  "months": [
+   22,
+   16,
+   20,
+   6,
+   16,
+   11,
+   13,
+   8,
+   24,
+   17,
+   17,
+   18
+  ],
+  "seen": 188,
+  "reach": [
+   -29.2,
+   -33.8
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/80157783/medium.jpg",
+   "credit": "(c) Francisco Castro Carmona, some rights reserved (CC BY-NC), uploaded by Francisco Castro Carmona"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Ochetorhynchus_melanurus",
+   "en": "https://en.wikipedia.org/wiki/Crag_chilia"
+  }
+ },
+ "Sicalis luteola": {
+  "english": "Grassland Yellow-Finch",
+  "family": "Thraupidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   72,
+   39,
+   14,
+   11,
+   18,
+   25,
+   33,
+   56,
+   142,
+   151,
+   149,
+   108
+  ],
+  "seen": 818,
+  "reach": [
+   -29.9,
+   -41.9
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/33491763/medium.jpeg",
+   "credit": "no rights reserved, uploaded by Diego Carús"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Sicalis_luteola",
+   "en": "https://en.wikipedia.org/wiki/Grassland_yellow_finch"
+  }
+ },
+ "Zonibyx modestus": {
+  "english": "Rufous-chested Dotterel",
+  "family": "Charadriidae",
+  "order": "Charadriiformes",
+  "iucn": "LC",
+  "chile": "LC",
+  "origin": "native",
+  "months": [
+   23,
+   63,
+   96,
+   74,
+   101,
+   64,
+   80,
+   66,
+   55,
+   7,
+   14,
+   8
+  ],
+  "seen": 651,
+  "reach": [
+   -30.0,
+   -53.3
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/69663212/medium.jpg",
+   "credit": "(c) marta_hernandez, some rights reserved (CC BY-NC), uploaded by marta_hernandez"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Charadrius_modestus",
+   "en": "https://en.wikipedia.org/wiki/Rufous-chested_dotterel"
+  }
+ },
+ "Hesperoburhinus superciliaris": {
+  "english": "Peruvian Thick-knee",
+  "family": "Burhinidae",
+  "order": "Charadriiformes",
+  "iucn": "VU",
+  "chile": "VU",
+  "origin": "native",
+  "months": [
+   5,
+   7,
+   4,
+   2,
+   1,
+   2,
+   3,
+   2,
+   1,
+   5,
+   8,
+   2
+  ],
+  "seen": 42,
+  "reach": [
+   -18.4,
+   -18.6
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/619041582/medium.jpg",
+   "credit": "(c) Eduardo Muñoz Orellana, some rights reserved (CC BY-NC), uploaded by Eduardo Muñoz Orellana"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Hesperoburhinus_superciliaris",
+   "en": "https://en.wikipedia.org/wiki/Peruvian_thick-knee"
+  }
+ },
+ "Anarhynchus collaris": {
+  "english": "Collared Plover",
+  "family": "Charadriidae",
+  "order": "Charadriiformes",
+  "iucn": "LC",
+  "chile": "NT",
+  "origin": "native",
+  "months": [
+   20,
+   32,
+   18,
+   25,
+   49,
+   41,
+   52,
+   39,
+   27,
+   14,
+   21,
+   11
+  ],
+  "seen": 349,
+  "reach": [
+   -29.9,
+   -38.8
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/37910349/medium.jpg",
+   "credit": "(c) pedro vargas, some rights reserved (CC BY-NC), uploaded by pedro vargas"
+  },
+  "wiki": {
+   "en": "https://en.wikipedia.org/wiki/Collared_plover"
+  }
+ },
+ "Enicognathus leptorhynchus": {
+  "english": "Slender-billed Parakeet",
+  "family": "Psittacidae",
+  "order": "Psittaciformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   56,
+   71,
+   37,
+   16,
+   5,
+   4,
+   4,
+   7,
+   5,
+   39,
+   65,
+   36
+  ],
+  "seen": 345,
+  "reach": [
+   -37.7,
+   -42.7
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29552701/medium.jpeg",
+   "credit": "(c) Alexander Görlt, some rights reserved (CC BY-NC), uploaded by Alexander Görlt"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Enicognathus_leptorhynchus",
+   "en": "https://en.wikipedia.org/wiki/Slender-billed_parakeet"
+  }
+ },
+ "Glaucidium peruanum": {
+  "english": "Peruvian Pygmy-Owl",
+  "family": "Strigidae",
+  "order": "Strigiformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   1,
+   0,
+   3,
+   2,
+   0,
+   1,
+   0,
+   0,
+   1,
+   0,
+   4,
+   0
+  ],
+  "seen": 12,
+  "reach": [
+   -18.3,
+   -19.0
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/267193404/medium.jpg",
+   "credit": "(c) Ken Chamberlain, some rights reserved (CC BY-NC), uploaded by Ken Chamberlain"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Glaucidium_peruanum",
+   "en": "https://en.wikipedia.org/wiki/Pacific_pygmy_owl"
+  }
+ },
+ "Cinclodes patagonicus": {
+  "english": "Dark-bellied Cinclodes",
+  "family": "Furnariidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   155,
+   230,
+   151,
+   93,
+   66,
+   62,
+   72,
+   77,
+   78,
+   132,
+   162,
+   147
+  ],
+  "seen": 1425,
+  "reach": [
+   -33.7,
+   -53.2
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/199100343/medium.jpg",
+   "credit": "(c) Tamara Catalán Bermudez, some rights reserved (CC BY-NC), uploaded by Tamara Catalán Bermudez"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Cinclodes_patagonicus",
+   "en": "https://en.wikipedia.org/wiki/Dark-bellied_cinclodes"
+  }
+ },
+ "Scytalopus fuscus": {
+  "english": "Dusky Tapaculo",
+  "family": "Rhinocryptidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "endemic",
+  "months": [
+   4,
+   9,
+   2,
+   7,
+   3,
+   3,
+   2,
+   8,
+   8,
+   11,
+   8,
+   10
+  ],
+  "seen": 75,
+  "reach": [
+   -29.9,
+   -36.8
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/440452672/medium.jpeg",
+   "credit": "(c) ignacio_diaz05, some rights reserved (CC BY)"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Scytalopus_fuscus",
+   "en": "https://en.wikipedia.org/wiki/Dusky_tapaculo"
+  }
+ },
+ "Callipepla californica": {
+  "english": "California Quail",
+  "family": "Odontophoridae",
+  "order": "Galliformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "introduced",
+  "months": [
+   137,
+   117,
+   67,
+   52,
+   39,
+   35,
+   45,
+   49,
+   146,
+   187,
+   246,
+   196
+  ],
+  "seen": 1316,
+  "reach": [
+   -30.3,
+   -38.8
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/443842323/medium.jpg",
+   "credit": "(c) Caiden, some rights reserved (CC BY-NC), uploaded by Caiden"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Callipepla_californica",
+   "en": "https://en.wikipedia.org/wiki/California_quail"
+  }
+ },
+ "Sylviorthorhynchus desmursii": {
+  "english": "Des Murs's Wiretail",
+  "family": "Furnariidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   16,
+   18,
+   16,
+   14,
+   15,
+   8,
+   3,
+   6,
+   17,
+   18,
+   18,
+   9
+  ],
+  "seen": 158,
+  "reach": [
+   -33.4,
+   -43.3
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/375138727/medium.jpeg",
+   "credit": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Sylviorthorhynchus_desmursii",
+   "en": "https://en.wikipedia.org/wiki/Des_Murs%27s_wiretail"
+  }
+ },
+ "Pygarrhichas albogularis": {
+  "english": "White-throated Treerunner",
+  "family": "Furnariidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   62,
+   82,
+   43,
+   28,
+   43,
+   15,
+   21,
+   24,
+   28,
+   24,
+   26,
+   42
+  ],
+  "seen": 438,
+  "reach": [
+   -34.6,
+   -53.6
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/3219134/medium.JPG",
+   "credit": "(c) Damon Tighe, some rights reserved (CC BY-NC), uploaded by Damon Tighe"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Pygarrhichas_albogularis",
+   "en": "https://en.wikipedia.org/wiki/White-throated_treerunner"
+  }
+ },
+ "Phrygilus patagonicus": {
+  "english": "Patagonian Sierra-Finch",
+  "family": "Thraupidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   153,
+   159,
+   67,
+   31,
+   58,
+   70,
+   85,
+   82,
+   85,
+   123,
+   116,
+   131
+  ],
+  "seen": 1160,
+  "reach": [
+   -36.8,
+   -53.7
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17551/medium.jpg",
+   "credit": "(c) Nestor Galina, some rights reserved (CC BY)"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Phrygilus_patagonicus",
+   "en": "https://en.wikipedia.org/wiki/Patagonian_sierra_finch"
+  }
+ },
+ "Strix rufipes": {
+  "english": "Rufous-legged Owl",
+  "family": "Strigidae",
+  "order": "Strigiformes",
+  "iucn": "LC",
+  "chile": "NT",
+  "origin": "native",
+  "months": [
+   17,
+   10,
+   13,
+   9,
+   14,
+   2,
+   12,
+   8,
+   19,
+   21,
+   21,
+   27
+  ],
+  "seen": 173,
+  "reach": [
+   -33.4,
+   -51.0
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/384798110/medium.jpeg",
+   "credit": "(c) Christoph Moning, some rights reserved (CC BY), uploaded by Christoph Moning"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Strix_rufipes",
+   "en": "https://en.wikipedia.org/wiki/Rufous-legged_owl"
+  }
+ },
+ "Myiopsitta monachus": {
+  "english": "Monk Parakeet",
+  "family": "Psittacidae",
+  "order": "Psittaciformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "introduced",
+  "months": [
+   75,
+   52,
+   73,
+   92,
+   60,
+   85,
+   65,
+   95,
+   86,
+   78,
+   97,
+   133
+  ],
+  "seen": 991,
+  "reach": [
+   -33.0,
+   -34.2
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101224790/medium.jpg",
+   "credit": "(c) Juan Emilio, some rights reserved (CC BY-SA)"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Myiopsitta_monachus",
+   "en": "https://en.wikipedia.org/wiki/Monk_parakeet"
+  }
+ },
+ "Pyrope pyrope": {
+  "english": "Fire-eyed Diucon",
+  "family": "Tyrannidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   170,
+   212,
+   179,
+   209,
+   260,
+   276,
+   299,
+   237,
+   203,
+   163,
+   165,
+   141
+  ],
+  "seen": 2514,
+  "reach": [
+   -29.9,
+   -51.0
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/5559406/medium.jpeg",
+   "credit": "(c) Claudia Komesu, some rights reserved (CC BY-NC), uploaded by Claudia Komesu"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Pyrope_pyrope",
+   "en": "https://en.wikipedia.org/wiki/Fire-eyed_diucon"
+  }
+ },
+ "Muscisaxicola albilora": {
+  "english": "White-browed Ground-Tyrant",
+  "family": "Tyrannidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   38,
+   26,
+   21,
+   4,
+   0,
+   1,
+   1,
+   0,
+   0,
+   22,
+   42,
+   61
+  ],
+  "seen": 216,
+  "reach": [
+   -32.9,
+   -51.0
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/103578316/medium.jpg",
+   "credit": "(c) Juan Rodolfo Lillo Lobos, some rights reserved (CC BY-NC), uploaded by Juan Rodolfo Lillo Lobos"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Muscisaxicola_albilora",
+   "en": "https://en.wikipedia.org/wiki/White-browed_ground_tyrant"
+  }
+ },
+ "Systellura longirostris": {
+  "english": "Band-winged Nightjar",
+  "family": "Caprimulgidae",
+  "order": "Caprimulgiformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   29,
+   39,
+   29,
+   29,
+   35,
+   31,
+   19,
+   17,
+   28,
+   22,
+   30,
+   24
+  ],
+  "seen": 332,
+  "reach": [
+   -29.9,
+   -41.1
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/61727101/medium.jpg",
+   "credit": "(c) André Adeodato, some rights reserved (CC BY-NC), uploaded by André Adeodato"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Systellura_longirostris",
+   "en": "https://en.wikipedia.org/wiki/Band-winged_nightjar"
+  }
+ },
+ "Quechuavis decussata": {
+  "english": "Tschudi's Nightjar",
+  "family": "Caprimulgidae",
+  "order": "Caprimulgiformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   0,
+   2,
+   1,
+   0,
+   0,
+   0,
+   1,
+   0,
+   0,
+   2,
+   0,
+   0
+  ],
+  "seen": 6,
+  "reach": [
+   -18.3,
+   -20.5
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/100190847/medium.jpg",
+   "credit": "(c) Nick Athanas, some rights reserved (CC BY-NC-SA)"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Quechuavis_decussata",
+   "en": "https://en.wikipedia.org/wiki/Tschudi%27s_nightjar"
+  }
+ },
+ "Ardea cocoi": {
+  "english": "Cocoi Heron",
+  "family": "Ardeidae",
+  "order": "Pelecaniformes",
+  "iucn": "LC",
+  "chile": "LC",
+  "origin": "native",
+  "months": [
+   99,
+   111,
+   103,
+   108,
+   115,
+   92,
+   109,
+   77,
+   81,
+   96,
+   121,
+   72
+  ],
+  "seen": 1184,
+  "reach": [
+   -29.9,
+   -41.3
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/150223557/medium.jpg",
+   "credit": "(c) Paul Donahue, some rights reserved (CC BY-NC), uploaded by Paul Donahue"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Ardea_cocoi",
+   "en": "https://en.wikipedia.org/wiki/Cocoi_heron"
+  }
+ },
+ "Chroicocephalus maculipennis": {
+  "english": "Brown-hooded Gull",
+  "family": "Laridae",
+  "order": "Charadriiformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   413,
+   371,
+   181,
+   77,
+   68,
+   61,
+   92,
+   150,
+   161,
+   243,
+   314,
+   340
+  ],
+  "seen": 2471,
+  "reach": [
+   -32.9,
+   -51.7
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2667918/medium.jpg",
+   "credit": "(c) Cláudio Dias Timm, some rights reserved (CC BY-NC-SA)"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Chroicocephalus_maculipennis",
+   "en": "https://en.wikipedia.org/wiki/Brown-hooded_gull"
+  }
+ },
+ "Larus dominicanus": {
+  "english": "Kelp Gull",
+  "family": "Laridae",
+  "order": "Charadriiformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   639,
+   700,
+   510,
+   262,
+   241,
+   249,
+   265,
+   317,
+   362,
+   565,
+   775,
+   598
+  ],
+  "seen": 5483,
+  "reach": [
+   -29.1,
+   -54.9
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/131558116/medium.jpg",
+   "credit": "(c) Sebastián Lescano, some rights reserved (CC BY-NC), uploaded by Sebastián Lescano"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Larus_dominicanus",
+   "en": "https://en.wikipedia.org/wiki/Kelp_gull"
+  }
+ },
+ "Larosterna inca": {
+  "english": "Inca Tern",
+  "family": "Laridae",
+  "order": "Charadriiformes",
+  "iucn": "NT",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   107,
+   113,
+   106,
+   88,
+   81,
+   66,
+   67,
+   84,
+   85,
+   146,
+   186,
+   117
+  ],
+  "seen": 1246,
+  "reach": [
+   -18.5,
+   -36.7
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/143658416/medium.jpeg",
+   "credit": "(c) Ernesto Octavio Guzman Tapia, some rights reserved (CC BY-NC), uploaded by Ernesto Octavio Guzman Tapia"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Larosterna_inca",
+   "en": "https://en.wikipedia.org/wiki/Inca_tern"
+  }
+ },
+ "Tachycineta leucopyga": {
+  "english": "Chilean Swallow",
+  "family": "Hirundinidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   172,
+   111,
+   35,
+   42,
+   41,
+   49,
+   78,
+   93,
+   140,
+   182,
+   229,
+   165
+  ],
+  "seen": 1337,
+  "reach": [
+   -30.0,
+   -51.5
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/70927/medium.jpg",
+   "credit": "(c) Cláudio Dias Timm, some rights reserved (CC BY-NC-SA)"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Tachycineta_leucopyga",
+   "en": "https://en.wikipedia.org/wiki/Chilean_swallow"
+  }
+ },
+ "Pygochelidon cyanoleuca": {
+  "english": "Blue-and-white Swallow",
+  "family": "Hirundinidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   52,
+   23,
+   13,
+   2,
+   0,
+   3,
+   8,
+   27,
+   53,
+   64,
+   58,
+   21
+  ],
+  "seen": 324,
+  "reach": [
+   -22.7,
+   -42.4
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/267351662/medium.jpg",
+   "credit": "(c) Steve Foss, some rights reserved (CC BY-NC), uploaded by Steve Foss"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Pygochelidon_cyanoleuca",
+   "en": "https://en.wikipedia.org/wiki/Blue-and-white_swallow"
+  }
+ },
+ "Petrochelidon pyrrhonota": {
+  "english": "Cliff Swallow",
+  "family": "Hirundinidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   2,
+   7,
+   1
+  ],
+  "seen": 14,
+  "reach": [
+   -20.9,
+   -54.9
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/27372454/medium.jpeg",
+   "credit": "(c) Dean Hester, some rights reserved (CC BY), uploaded by Dean Hester"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Petrochelidon_pyrrhonota",
+   "en": "https://en.wikipedia.org/wiki/Cliff_swallow"
+  }
+ },
+ "Passer domesticus": {
+  "english": "House Sparrow",
+  "family": "Passeridae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "introduced",
+  "months": [
+   113,
+   99,
+   101,
+   66,
+   84,
+   132,
+   94,
+   108,
+   145,
+   191,
+   228,
+   179
+  ],
+  "seen": 1540,
+  "reach": [
+   -22.9,
+   -51.7
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4608133/medium.jpg",
+   "credit": "(c) Ximo Galarza, some rights reserved (CC BY-NC-SA)"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Passer_domesticus",
+   "en": "https://en.wikipedia.org/wiki/House_sparrow"
+  }
+ },
+ "Falco peregrinus": {
+  "english": "Peregrine Falcon",
+  "family": "Falconidae",
+  "order": "Falconiformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   44,
+   37,
+   30,
+   18,
+   14,
+   17,
+   18,
+   8,
+   8,
+   16,
+   27,
+   35
+  ],
+  "seen": 272,
+  "reach": [
+   -20.2,
+   -52.1
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/188188183/medium.jpg",
+   "credit": "(c) nautiboy, some rights reserved (CC BY-NC)"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Falco_peregrinus",
+   "en": "https://en.wikipedia.org/wiki/Peregrine_falcon"
+  }
+ },
+ "Nycticorax nycticorax": {
+  "english": "Black-crowned Night Heron",
+  "family": "Ardeidae",
+  "order": "Pelecaniformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   309,
+   268,
+   169,
+   128,
+   128,
+   127,
+   115,
+   107,
+   183,
+   255,
+   316,
+   292
+  ],
+  "seen": 2397,
+  "reach": [
+   -18.5,
+   -51.7
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/49357930/medium.jpg",
+   "credit": "no rights reserved, uploaded by Kyle Nessen"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Nycticorax_nycticorax",
+   "en": "https://en.wikipedia.org/wiki/Black-crowned_night_heron"
+  }
+ },
+ "Podiceps major": {
+  "english": "Great Grebe",
+  "family": "Podicipedidae",
+  "order": "Podicipediformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   134,
+   146,
+   122,
+   63,
+   78,
+   44,
+   62,
+   70,
+   96,
+   113,
+   173,
+   125
+  ],
+  "seen": 1226,
+  "reach": [
+   -30.0,
+   -51.1
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/4901168/medium.jpg",
+   "credit": "(c) Daniele Colombo, some rights reserved (CC BY-NC-SA)"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Podiceps_major",
+   "en": "https://en.wikipedia.org/wiki/Great_grebe"
+  }
+ },
+ "Pteroptochos castaneus": {
+  "english": "Chestnut-throated Huet-huet",
+  "family": "Rhinocryptidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   9,
+   14,
+   6,
+   6,
+   2,
+   1,
+   2,
+   1,
+   5,
+   8,
+   2,
+   8
+  ],
+  "seen": 64,
+  "reach": [
+   -34.2,
+   -36.9
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111947109/medium.jpeg",
+   "credit": "(c) Luis Campos Hedberg, some rights reserved (CC BY-NC), uploaded by Luis Campos Hedberg"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Pteroptochos_castaneus",
+   "en": "https://en.wikipedia.org/wiki/Chestnut-throated_huet-huet"
+  }
+ },
+ "Pteroptochos tarnii": {
+  "english": "Black-throated Huet-huet",
+  "family": "Rhinocryptidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   75,
+   75,
+   61,
+   39,
+   22,
+   11,
+   14,
+   7,
+   12,
+   16,
+   26,
+   50
+  ],
+  "seen": 408,
+  "reach": [
+   -37.9,
+   -46.8
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/292479760/medium.jpg",
+   "credit": "(c) Tamara Catalán Bermudez, some rights reserved (CC BY-NC), uploaded by Tamara Catalán Bermudez"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Pteroptochos_tarnii",
+   "en": "https://en.wikipedia.org/wiki/Black-throated_huet-huet"
+  }
+ },
+ "Spinus barbatus": {
+  "english": "Black-chinned Siskin",
+  "family": "Fringillidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   152,
+   106,
+   46,
+   47,
+   100,
+   153,
+   161,
+   234,
+   267,
+   241,
+   227,
+   198
+  ],
+  "seen": 1932,
+  "reach": [
+   -30.1,
+   -51.1
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/122884931/medium.jpg",
+   "credit": "(c) Ariel Cabrera Foix, some rights reserved (CC BY-NC-SA), uploaded by Ariel Cabrera Foix"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Spinus_barbatus",
+   "en": "https://en.wikipedia.org/wiki/Black-chinned_siskin"
+  }
+ },
+ "Tyto furcata": {
+  "english": "American Barn Owl",
+  "family": "Tytonidae",
+  "order": "Strigiformes",
+  "iucn": null,
+  "chile": null,
+  "origin": "native",
+  "months": [
+   41,
+   37,
+   29,
+   33,
+   23,
+   27,
+   38,
+   24,
+   48,
+   59,
+   42,
+   34
+  ],
+  "seen": 435,
+  "reach": [
+   -30.6,
+   -41.3
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/103695544/medium.jpg",
+   "credit": "(c) Andria E. Hernandez, some rights reserved (CC BY-NC), uploaded by Andria E. Hernandez"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Tyto_furcata",
+   "en": "https://en.wikipedia.org/wiki/American_barn_owl"
+  }
+ },
+ "Leistes bellicosus": {
+  "english": "Peruvian Meadowlark",
+  "family": "Icteridae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   3,
+   4,
+   2,
+   0,
+   3,
+   11,
+   11,
+   4,
+   1,
+   9,
+   8,
+   4
+  ],
+  "seen": 60,
+  "reach": [
+   -18.4,
+   -18.5
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/591193932/medium.jpg",
+   "credit": "(c) Fabricio Mora, some rights reserved (CC BY-NC), uploaded by Fabricio Mora"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Leistes_bellicosus",
+   "en": "https://en.wikipedia.org/wiki/Peruvian_meadowlark"
+  }
+ },
+ "Geositta rufipennis": {
+  "english": "Rufous-banded Miner",
+  "family": "Furnariidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   52,
+   43,
+   24,
+   33,
+   31,
+   9,
+   24,
+   8,
+   26,
+   49,
+   43,
+   62
+  ],
+  "seen": 404,
+  "reach": [
+   -26.9,
+   -35.1
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/170917819/medium.jpg",
+   "credit": "(c) Juan Rodolfo Lillo Lobos, some rights reserved (CC BY-NC), uploaded by Juan Rodolfo Lillo Lobos"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Geositta_rufipennis",
+   "en": "https://en.wikipedia.org/wiki/Rufous-banded_miner"
+  }
+ },
+ "Asio flammeus": {
+  "english": "Short-eared Owl",
+  "family": "Strigidae",
+  "order": "Strigiformes",
+  "iucn": "LC",
+  "chile": "LC",
+  "origin": "native",
+  "months": [
+   22,
+   22,
+   14,
+   13,
+   15,
+   11,
+   21,
+   38,
+   24,
+   17,
+   18,
+   19
+  ],
+  "seen": 234,
+  "reach": [
+   -32.8,
+   -50.9
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/464246803/medium.jpg",
+   "credit": "(c) Deborah Freeman, some rights reserved (CC BY-NC), uploaded by Deborah Freeman"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Asio_flammeus",
+   "en": "https://en.wikipedia.org/wiki/Short-eared_owl"
+  }
+ },
+ "Columba livia": {
+  "english": "Rock Pigeon",
+  "family": "Columbidae",
+  "order": "Columbiformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "introduced",
+  "months": [
+   107,
+   95,
+   118,
+   119,
+   111,
+   154,
+   70,
+   80,
+   99,
+   169,
+   171,
+   155
+  ],
+  "seen": 1448,
+  "reach": [
+   -30.0,
+   -42.4
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/466776975/medium.jpg",
+   "credit": "(c) Birds of Gilgit-Baltistan, some rights reserved (CC BY-SA)"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Columba_livia",
+   "en": "https://en.wikipedia.org/wiki/Rock_dove"
+  }
+ },
+ "Zenaida meloda": {
+  "english": "West Peruvian Dove",
+  "family": "Columbidae",
+  "order": "Columbiformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   75,
+   80,
+   49,
+   65,
+   73,
+   55,
+   65,
+   51,
+   99,
+   94,
+   103,
+   59
+  ],
+  "seen": 868,
+  "reach": [
+   -18.6,
+   -33.8
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/319070472/medium.jpg",
+   "credit": "(c) Mónica Soto Barahona, some rights reserved (CC BY-NC), uploaded by Mónica Soto Barahona"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Zenaida_meloda",
+   "en": "https://en.wikipedia.org/wiki/West_Peruvian_dove"
+  }
+ },
+ "Anas georgica": {
+  "english": "Yellow-billed Pintail",
+  "family": "Anatidae",
+  "order": "Anseriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   157,
+   170,
+   92,
+   68,
+   86,
+   49,
+   79,
+   145,
+   243,
+   246,
+   226,
+   163
+  ],
+  "seen": 1724,
+  "reach": [
+   -29.9,
+   -51.7
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/171584475/medium.jpeg",
+   "credit": "(c) Bryan Caro San Martin, some rights reserved (CC BY-NC), uploaded by Bryan Caro San Martin"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Anas_georgica",
+   "en": "https://en.wikipedia.org/wiki/Yellow-billed_pintail"
+  }
+ },
+ "Mareca sibilatrix": {
+  "english": "Chiloe Wigeon",
+  "family": "Anatidae",
+  "order": "Anseriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   150,
+   154,
+   120,
+   60,
+   60,
+   46,
+   56,
+   74,
+   166,
+   236,
+   311,
+   174
+  ],
+  "seen": 1607,
+  "reach": [
+   -29.9,
+   -53.1
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/149748108/medium.jpg",
+   "credit": "(c) Luciano Massa, some rights reserved (CC BY), uploaded by Luciano Massa"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Mareca_sibilatrix",
+   "en": "https://en.wikipedia.org/wiki/Chilo%C3%A9_wigeon"
+  }
+ },
+ "Athene cunicularia": {
+  "english": "Burrowing Owl",
+  "family": "Strigidae",
+  "order": "Strigiformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   122,
+   78,
+   92,
+   71,
+   86,
+   81,
+   96,
+   120,
+   158,
+   156,
+   190,
+   177
+  ],
+  "seen": 1427,
+  "reach": [
+   -23.1,
+   -39.8
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/105784586/medium.jpeg",
+   "credit": "(c) Bill Levine, some rights reserved (CC BY), uploaded by Bill Levine"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Athene_cunicularia",
+   "en": "https://en.wikipedia.org/wiki/Burrowing_owl"
+  }
+ },
+ "Attagis gayi": {
+  "english": "Rufous-bellied Seedsnipe",
+  "family": "Thinocoridae",
+  "order": "Charadriiformes",
+  "iucn": "LC",
+  "chile": "LC",
+  "origin": "native",
+  "months": [
+   4,
+   9,
+   7,
+   9,
+   1,
+   2,
+   2,
+   2,
+   2,
+   3,
+   7,
+   12
+  ],
+  "seen": 60,
+  "reach": [
+   -22.3,
+   -46.9
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/260760138/medium.jpg",
+   "credit": "(c) Ryan Shaw, some rights reserved (CC BY-NC)"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Attagis_gayi",
+   "en": "https://en.wikipedia.org/wiki/Rufous-bellied_seedsnipe"
+  }
+ },
+ "Himantopus mexicanus": {
+  "english": "Black-necked Stilt",
+  "family": "Recurvirostridae",
+  "order": "Charadriiformes",
+  "iucn": null,
+  "chile": null,
+  "origin": "native",
+  "months": [
+   139,
+   112,
+   80,
+   72,
+   88,
+   69,
+   99,
+   80,
+   136,
+   132,
+   164,
+   96
+  ],
+  "seen": 1267,
+  "reach": [
+   -29.8,
+   -39.0
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/151203059/medium.jpg",
+   "credit": "(c) JuanFelipeRR, some rights reserved (CC BY-NC), uploaded by JuanFelipeRR"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Himantopus_mexicanus",
+   "en": "https://en.wikipedia.org/wiki/Black-necked_stilt"
+  }
+ },
+ "Parabuteo unicinctus": {
+  "english": "Harris's Hawk",
+  "family": "Accipitridae",
+  "order": "Accipitriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   93,
+   110,
+   132,
+   129,
+   180,
+   176,
+   174,
+   152,
+   85,
+   81,
+   70,
+   68
+  ],
+  "seen": 1450,
+  "reach": [
+   -27.3,
+   -36.8
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/191470/medium.jpg",
+   "credit": "(c) Greg Lasley, some rights reserved (CC BY-NC), uploaded by Greg Lasley"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Parabuteo_unicinctus",
+   "en": "https://en.wikipedia.org/wiki/Harris%27s_hawk"
+  }
+ },
+ "Sephanoides sephaniodes": {
+  "english": "Green-backed Firecrown",
+  "family": "Trochilidae",
+  "order": "Apodiformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   73,
+   121,
+   208,
+   244,
+   285,
+   266,
+   224,
+   208,
+   147,
+   91,
+   64,
+   65
+  ],
+  "seen": 1996,
+  "reach": [
+   -31.5,
+   -43.4
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/238706641/medium.jpg",
+   "credit": "(c) Science and Education Coordinator MS FRAM, some rights reserved (CC BY-NC), uploaded by Science and Education Coordinator MS FRAM"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Sephanoides_sephaniodes",
+   "en": "https://en.wikipedia.org/wiki/Green-backed_firecrown"
+  }
+ },
+ "Rhodopis vesper": {
+  "english": "Oasis Hummingbird",
+  "family": "Trochilidae",
+  "order": "Apodiformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   57,
+   60,
+   66,
+   82,
+   97,
+   89,
+   115,
+   89,
+   90,
+   107,
+   71,
+   58
+  ],
+  "seen": 981,
+  "reach": [
+   -18.5,
+   -30.7
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/378898288/medium.jpg",
+   "credit": "(c) Juan Rodolfo Lillo Lobos, some rights reserved (CC BY-NC), uploaded by Juan Rodolfo Lillo Lobos"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Rhodopis_vesper",
+   "en": "https://en.wikipedia.org/wiki/Oasis_hummingbird"
+  }
+ },
+ "Patagona gigas": {
+  "english": "Southern Giant-Hummingbird",
+  "family": "Trochilidae",
+  "order": "Apodiformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   168,
+   76,
+   11,
+   2,
+   3,
+   2,
+   16,
+   94,
+   207,
+   161,
+   174,
+   165
+  ],
+  "seen": 1079,
+  "reach": [
+   -29.6,
+   -34.4
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/315790756/medium.jpg",
+   "credit": "(c) Carolina Allendes, some rights reserved (CC BY-NC), uploaded by Carolina Allendes"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Patagona_gigas",
+   "en": "https://en.wikipedia.org/wiki/Southern_giant_hummingbird"
+  }
+ },
+ "Laterallus jamaicensis": {
+  "english": "Black Rail",
+  "family": "Rallidae",
+  "order": "Gruiformes",
+  "iucn": "EN",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   0,
+   0,
+   0,
+   2,
+   1,
+   0,
+   2,
+   0,
+   1,
+   1,
+   2,
+   3
+  ],
+  "seen": 12,
+  "reach": [
+   -27.4,
+   -39.8
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/246547137/medium.jpg",
+   "credit": "(c) benjaminlucking, some rights reserved (CC BY-NC)"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Laterallus_jamaicensis",
+   "en": "https://en.wikipedia.org/wiki/Black_rail"
+  }
+ },
+ "Pardirallus sanguinolentus": {
+  "english": "Plumbeous Rail",
+  "family": "Rallidae",
+  "order": "Gruiformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   105,
+   113,
+   64,
+   45,
+   45,
+   34,
+   58,
+   59,
+   78,
+   89,
+   112,
+   79
+  ],
+  "seen": 881,
+  "reach": [
+   -29.9,
+   -51.1
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/353619975/medium.jpeg",
+   "credit": "(c) Ben Lyle Bedard, some rights reserved (CC BY), uploaded by Ben Lyle Bedard"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Pardirallus_sanguinolentus",
+   "en": "https://en.wikipedia.org/wiki/Plumbeous_rail"
+  }
+ },
+ "Haematopus palliatus": {
+  "english": "American Oystercatcher",
+  "family": "Haematopodidae",
+  "order": "Charadriiformes",
+  "iucn": "LC",
+  "chile": "NT",
+  "origin": "native",
+  "months": [
+   308,
+   261,
+   156,
+   82,
+   85,
+   102,
+   144,
+   157,
+   223,
+   281,
+   305,
+   263
+  ],
+  "seen": 2367,
+  "reach": [
+   -23.6,
+   -42.5
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/159938212/medium.jpg",
+   "credit": "(c) Carlos Moura, some rights reserved (CC BY-NC), uploaded by Carlos Moura"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Haematopus_palliatus",
+   "en": "https://en.wikipedia.org/wiki/American_oystercatcher"
+  }
+ },
+ "Haematopus ater": {
+  "english": "Blackish Oystercatcher",
+  "family": "Haematopodidae",
+  "order": "Charadriiformes",
+  "iucn": "LC",
+  "chile": "LC",
+  "origin": "native",
+  "months": [
+   146,
+   152,
+   98,
+   78,
+   66,
+   84,
+   91,
+   105,
+   113,
+   148,
+   146,
+   126
+  ],
+  "seen": 1353,
+  "reach": [
+   -20.8,
+   -53.7
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/165615512/medium.jpeg",
+   "credit": "(c) ken_simonite, some rights reserved (CC BY-NC), uploaded by ken_simonite"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Haematopus_ater",
+   "en": "https://en.wikipedia.org/wiki/Blackish_oystercatcher"
+  }
+ },
+ "Tringa melanoleuca": {
+  "english": "Greater Yellowlegs",
+  "family": "Scolopacidae",
+  "order": "Charadriiformes",
+  "iucn": "NT",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   87,
+   104,
+   69,
+   27,
+   25,
+   9,
+   17,
+   12,
+   37,
+   66,
+   74,
+   64
+  ],
+  "seen": 591,
+  "reach": [
+   -22.4,
+   -42.5
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/222174869/medium.jpg",
+   "credit": "(c) Kent Ross, some rights reserved (CC BY-NC), uploaded by Kent Ross"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Tringa_melanoleuca",
+   "en": "https://en.wikipedia.org/wiki/Greater_yellowlegs"
+  }
+ },
+ "Oressochen melanopterus": {
+  "english": "Andean Goose",
+  "family": "Anatidae",
+  "order": "Anseriformes",
+  "iucn": "LC",
+  "chile": "EN",
+  "origin": "native",
+  "months": [
+   45,
+   37,
+   27,
+   38,
+   60,
+   45,
+   77,
+   55,
+   60,
+   55,
+   74,
+   58
+  ],
+  "seen": 631,
+  "reach": [
+   -18.2,
+   -33.4
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/390133377/medium.jpg",
+   "credit": "(c) Ad Konings, some rights reserved (CC BY-NC), uploaded by Ad Konings"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Oressochen_melanopterus",
+   "en": "https://en.wikipedia.org/wiki/Andean_goose"
+  }
+ },
+ "Rhopospina alaudina": {
+  "english": "Band-tailed Sierra-Finch",
+  "family": "Thraupidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   17,
+   22,
+   24,
+   34,
+   31,
+   21,
+   28,
+   55,
+   74,
+   85,
+   51,
+   40
+  ],
+  "seen": 482,
+  "reach": [
+   -28.2,
+   -35.0
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/28490399/medium.jpeg",
+   "credit": "(c) Gustavo Fernando Durán, some rights reserved (CC BY-NC-SA), uploaded by Gustavo Fernando Durán"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Porphyrospiza_alaudina",
+   "en": "https://en.wikipedia.org/wiki/Band-tailed_sierra_finch"
+  }
+ },
+ "Vanellus resplendens": {
+  "english": "Andean Lapwing",
+  "family": "Charadriidae",
+  "order": "Charadriiformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   2,
+   1,
+   2,
+   0,
+   0,
+   4,
+   1,
+   3,
+   1,
+   4,
+   1,
+   4
+  ],
+  "seen": 23,
+  "reach": [
+   -17.6,
+   -23.7
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177277152/medium.jpeg",
+   "credit": "(c) Esteban Poveda, some rights reserved (CC BY), uploaded by Esteban Poveda"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Vanellus_resplendens",
+   "en": "https://en.wikipedia.org/wiki/Andean_lapwing"
+  }
+ },
+ "Arenaria interpres": {
+  "english": "Ruddy Turnstone",
+  "family": "Scolopacidae",
+  "order": "Charadriiformes",
+  "iucn": "NT",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   56,
+   61,
+   60,
+   46,
+   26,
+   22,
+   24,
+   16,
+   65,
+   95,
+   78,
+   54
+  ],
+  "seen": 603,
+  "reach": [
+   -18.5,
+   -41.6
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/771146321/medium.jpg",
+   "credit": "(c) John Turner Cambridge, some rights reserved (CC BY-NC), uploaded by John Turner Cambridge"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Arenaria_interpres",
+   "en": "https://en.wikipedia.org/wiki/Ruddy_turnstone"
+  }
+ },
+ "Phytotoma rara": {
+  "english": "Rufous-tailed Plantcutter",
+  "family": "Cotingidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   183,
+   147,
+   87,
+   84,
+   111,
+   147,
+   126,
+   166,
+   203,
+   206,
+   270,
+   225
+  ],
+  "seen": 1955,
+  "reach": [
+   -32.2,
+   -45.5
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/252294307/medium.jpg",
+   "credit": "(c) m-polzin, some rights reserved (CC BY-NC)"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Phytotoma_rara",
+   "en": "https://en.wikipedia.org/wiki/Rufous-tailed_plantcutter"
+  }
+ },
+ "Tachuris rubrigastra": {
+  "english": "Many-colored Rush Tyrant",
+  "family": "Tyrannidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   78,
+   48,
+   51,
+   59,
+   86,
+   79,
+   117,
+   62,
+   82,
+   86,
+   99,
+   59
+  ],
+  "seen": 906,
+  "reach": [
+   -29.9,
+   -39.8
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/327391616/medium.jpg",
+   "credit": "(c) By.Ulises, some rights reserved (CC BY-NC), uploaded by By.Ulises"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Tachuris_rubrigastra",
+   "en": "https://en.wikipedia.org/wiki/Many-colored_rush_tyrant"
+  }
+ },
+ "Fulica armillata": {
+  "english": "Red-gartered Coot",
+  "family": "Rallidae",
+  "order": "Gruiformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   191,
+   183,
+   139,
+   71,
+   113,
+   87,
+   147,
+   158,
+   157,
+   174,
+   271,
+   210
+  ],
+  "seen": 1901,
+  "reach": [
+   -29.9,
+   -51.3
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/425777609/medium.jpg",
+   "credit": "(c) pkondrashov, some rights reserved (CC BY-NC)"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Fulica_armillata",
+   "en": "https://en.wikipedia.org/wiki/Red-gartered_coot"
+  }
+ },
+ "Fulica rufifrons": {
+  "english": "Red-fronted Coot",
+  "family": "Rallidae",
+  "order": "Gruiformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   74,
+   64,
+   49,
+   50,
+   71,
+   63,
+   86,
+   53,
+   76,
+   96,
+   97,
+   82
+  ],
+  "seen": 861,
+  "reach": [
+   -28.1,
+   -36.8
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2043583/medium.jpg",
+   "credit": "(c) Jorge Schlemmer, some rights reserved (CC BY-NC), uploaded by Jorge Schlemmer"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Fulica_rufifrons",
+   "en": "https://en.wikipedia.org/wiki/Red-fronted_coot"
+  }
+ },
+ "Leptasthenura aegithaloides": {
+  "english": "Plain-mantled Tit-Spinetail",
+  "family": "Furnariidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   68,
+   60,
+   58,
+   52,
+   72,
+   98,
+   97,
+   96,
+   83,
+   94,
+   60,
+   59
+  ],
+  "seen": 897,
+  "reach": [
+   -23.6,
+   -41.6
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/82964328/medium.jpg",
+   "credit": "(c) Javier Gross, some rights reserved (CC BY-NC), uploaded by Javier Gross"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Leptasthenura_aegithaloides",
+   "en": "https://en.wikipedia.org/wiki/Plain-mantled_tit-spinetail"
+  }
+ },
+ "Daptrius chimango": {
+  "english": "Chimango Caracara",
+  "family": "Falconidae",
+  "order": "Falconiformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   598,
+   622,
+   535,
+   366,
+   314,
+   264,
+   320,
+   329,
+   343,
+   474,
+   609,
+   662
+  ],
+  "seen": 5436,
+  "reach": [
+   -29.9,
+   -53.1
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/583041395/medium.jpg",
+   "credit": "(c) Leonardo Quintana, some rights reserved (CC BY-NC), uploaded by Leonardo Quintana"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Daptrius_chimango",
+   "en": "https://en.wikipedia.org/wiki/Chimango_caracara"
+  }
+ },
+ "Patagioenas araucana": {
+  "english": "Chilean Pigeon",
+  "family": "Columbidae",
+  "order": "Columbiformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   51,
+   54,
+   30,
+   26,
+   32,
+   31,
+   64,
+   65,
+   68,
+   65,
+   76,
+   68
+  ],
+  "seen": 630,
+  "reach": [
+   -32.6,
+   -42.8
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/29163569/medium.jpeg",
+   "credit": "(c) Nicolas Olejnik, some rights reserved (CC BY), uploaded by Nicolas Olejnik"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Patagioenas_araucana",
+   "en": "https://en.wikipedia.org/wiki/Chilean_pigeon"
+  }
+ },
+ "Columbina picui": {
+  "english": "Picuí Ground Dove",
+  "family": "Columbidae",
+  "order": "Columbiformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   77,
+   83,
+   53,
+   43,
+   47,
+   36,
+   52,
+   58,
+   86,
+   85,
+   65,
+   74
+  ],
+  "seen": 759,
+  "reach": [
+   -30.0,
+   -37.2
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/553885334/medium.jpg",
+   "credit": "(c) Pablo Edgardo Lucconi Grisolia, some rights reserved (CC BY-NC), uploaded by Pablo Edgardo Lucconi Grisolia"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Columbina_picui",
+   "en": "https://en.wikipedia.org/wiki/Picui_ground_dove"
+  }
+ },
+ "Phleocryptes melanops": {
+  "english": "Wren-like Rushbird",
+  "family": "Furnariidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   32,
+   27,
+   13,
+   8,
+   22,
+   15,
+   20,
+   21,
+   40,
+   38,
+   62,
+   24
+  ],
+  "seen": 322,
+  "reach": [
+   -29.9,
+   -36.7
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/59558992/medium.jpg",
+   "credit": "(c) Adrian Braidotti, some rights reserved (CC BY-NC), uploaded by Adrian Braidotti"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Phleocryptes_melanops",
+   "en": "https://en.wikipedia.org/wiki/Wren-like_rushbird"
+  }
+ },
+ "Caracara plancus": {
+  "english": "Crested Caracara",
+  "family": "Falconidae",
+  "order": "Falconiformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   291,
+   289,
+   228,
+   135,
+   72,
+   52,
+   55,
+   60,
+   85,
+   176,
+   231,
+   219
+  ],
+  "seen": 1893,
+  "reach": [
+   -37.8,
+   -54.4
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/229340308/medium.jpg",
+   "credit": "(c) jachatata, some rights reserved (CC BY-NC), uploaded by jachatata"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Caracara_plancus",
+   "en": "https://en.wikipedia.org/wiki/Crested_caracara"
+  }
+ },
+ "Cyanoliseus patagonus": {
+  "english": "Burrowing Parakeet",
+  "family": "Psittacidae",
+  "order": "Psittaciformes",
+  "iucn": "LC",
+  "chile": "VU",
+  "origin": "native",
+  "months": [
+   63,
+   53,
+   44,
+   36,
+   91,
+   39,
+   54,
+   44,
+   84,
+   58,
+   50,
+   50
+  ],
+  "seen": 666,
+  "reach": [
+   -29.3,
+   -35.8
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/79627019/medium.jpg",
+   "credit": "(c) jose_canas_fotografia, some rights reserved (CC BY-NC)"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Cyanoliseus_patagonus",
+   "en": "https://en.wikipedia.org/wiki/Burrowing_parrot"
+  }
+ },
+ "Agelasticus thilius": {
+  "english": "Yellow-winged Blackbird",
+  "family": "Icteridae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   109,
+   80,
+   70,
+   64,
+   83,
+   69,
+   108,
+   115,
+   151,
+   160,
+   151,
+   71
+  ],
+  "seen": 1231,
+  "reach": [
+   -29.9,
+   -38.9
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/144707601/medium.jpg",
+   "credit": "(c) Juan Rodolfo Lillo Lobos, some rights reserved (CC BY-NC), uploaded by Juan Rodolfo Lillo Lobos"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Agelasticus_thilius",
+   "en": "https://en.wikipedia.org/wiki/Yellow-winged_blackbird"
+  }
+ },
+ "Bubo magellanicus": {
+  "english": "Magellanic Horned Owl",
+  "family": "Strigidae",
+  "order": "Strigiformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   106,
+   113,
+   73,
+   67,
+   73,
+   45,
+   54,
+   64,
+   65,
+   81,
+   79,
+   84
+  ],
+  "seen": 904,
+  "reach": [
+   -30.0,
+   -51.1
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/32660415/medium.jpeg",
+   "credit": "(c) Rigoberto Yáñez, some rights reserved (CC BY-NC), uploaded by Rigoberto Yáñez"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Bubo_magellanicus",
+   "en": "https://en.wikipedia.org/wiki/Magellanic_horned_owl"
+  }
+ },
+ "Pteroptochos megapodius": {
+  "english": "Moustached Turca",
+  "family": "Rhinocryptidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "endemic",
+  "months": [
+   55,
+   57,
+   38,
+   43,
+   45,
+   48,
+   54,
+   51,
+   86,
+   75,
+   42,
+   54
+  ],
+  "seen": 648,
+  "reach": [
+   -29.5,
+   -33.8
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/64228833/medium.jpg",
+   "credit": "(c) jorgevalenzuelae, some rights reserved (CC BY-NC)"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Pteroptochos_megapodius",
+   "en": "https://en.wikipedia.org/wiki/Moustached_turca"
+  }
+ },
+ "Metriopelia melanoptera": {
+  "english": "Black-winged Ground Dove",
+  "family": "Columbidae",
+  "order": "Columbiformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   48,
+   25,
+   17,
+   10,
+   2,
+   3,
+   6,
+   8,
+   4,
+   62,
+   48,
+   52
+  ],
+  "seen": 285,
+  "reach": [
+   -22.7,
+   -35.6
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/49447641/medium.jpg",
+   "credit": "(c) Scott Bowers, some rights reserved (CC BY-NC), uploaded by Scott Bowers"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Metriopelia_melanoptera",
+   "en": "https://en.wikipedia.org/wiki/Black-winged_ground_dove"
+  }
+ },
+ "Colorhamphus parvirostris": {
+  "english": "Patagonian Tyrant",
+  "family": "Tyrannidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   9,
+   10,
+   11,
+   31,
+   103,
+   116,
+   136,
+   130,
+   37,
+   8,
+   4,
+   10
+  ],
+  "seen": 605,
+  "reach": [
+   -32.8,
+   -42.9
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/82631780/medium.jpg",
+   "credit": "(c) Javier Gross, some rights reserved (CC BY-NC), uploaded by Javier Gross"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Colorhamphus_parvirostris",
+   "en": "https://en.wikipedia.org/wiki/Patagonian_tyrant"
+  }
+ },
+ "Rhopospina fruticeti": {
+  "english": "Mourning Sierra-Finch",
+  "family": "Thraupidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   55,
+   38,
+   82,
+   92,
+   96,
+   93,
+   102,
+   141,
+   223,
+   239,
+   97,
+   55
+  ],
+  "seen": 1313,
+  "reach": [
+   -23.6,
+   -35.5
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/17558/medium.jpg",
+   "credit": "(c) Vince Smith, some rights reserved (CC BY-NC-SA)"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Rhopospina_fruticeti",
+   "en": "https://en.wikipedia.org/wiki/Mourning_sierra_finch"
+  }
+ },
+ "Numenius hudsonicus": {
+  "english": "Hudsonian Whimbrel",
+  "family": "Scolopacidae",
+  "order": "Charadriiformes",
+  "iucn": null,
+  "chile": null,
+  "origin": "native",
+  "months": [
+   332,
+   351,
+   171,
+   91,
+   91,
+   70,
+   88,
+   113,
+   241,
+   344,
+   359,
+   226
+  ],
+  "seen": 2477,
+  "reach": [
+   -23.5,
+   -42.5
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1940369/medium.jpg",
+   "credit": "(c) Paul Cools, some rights reserved (CC BY-NC), uploaded by Paul Cools"
+  },
+  "wiki": {
+   "en": "https://en.wikipedia.org/wiki/Hudsonian_whimbrel"
+  }
+ },
+ "Turdus chiguanco": {
+  "english": "Chiguanco Thrush",
+  "family": "Turdidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   9,
+   12,
+   5,
+   5,
+   4,
+   12,
+   17,
+   5,
+   7,
+   11,
+   16,
+   13
+  ],
+  "seen": 116,
+  "reach": [
+   -18.2,
+   -38.5
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/174613038/medium.jpeg",
+   "credit": "(c) Esteban Poveda, some rights reserved (CC BY), uploaded by Esteban Poveda"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Turdus_chiguanco",
+   "en": "https://en.wikipedia.org/wiki/Chiguanco_thrush"
+  }
+ },
+ "Geranoaetus melanoleucus": {
+  "english": "Black-chested Buzzard-Eagle",
+  "family": "Accipitridae",
+  "order": "Accipitriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   102,
+   107,
+   160,
+   144,
+   118,
+   86,
+   115,
+   134,
+   125,
+   113,
+   120,
+   85
+  ],
+  "seen": 1409,
+  "reach": [
+   -31.6,
+   -53.0
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/1583597/medium.JPG",
+   "credit": "(c) Leandro Alvarez, some rights reserved (CC BY-NC-SA), uploaded by Leandro Alvarez"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Geranoaetus_melanoleucus",
+   "en": "https://en.wikipedia.org/wiki/Black-chested_buzzard-eagle"
+  }
+ },
+ "Sicalis flaveola": {
+  "english": "Saffron Finch",
+  "family": "Thraupidae",
+  "order": "Passeriformes",
+  "iucn": "LC",
+  "chile": null,
+  "origin": "native",
+  "months": [
+   10,
+   17,
+   8,
+   1,
+   4,
+   5,
+   4,
+   5,
+   3,
+   10,
+   12,
+   9
+  ],
+  "seen": 88,
+  "reach": [
+   -36.7,
+   -41.5
+  ],
+  "photo": {
+   "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/220765971/medium.jpg",
+   "credit": "(c) Alejandro  Bayer Tamayo, some rights reserved (CC BY-SA)"
+  },
+  "wiki": {
+   "es": "https://es.wikipedia.org/wiki/Sicalis_flaveola",
+   "en": "https://en.wikipedia.org/wiki/Saffron_finch"
+  }
+ }
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, viewport-fit=cover"><meta name="theme-color" content="#000000">
+<title>Sound atlas of Chile</title>
+<meta name="description" content="110 birds of Chile, drawn by their own songs. Watch each song grow into a form of points in space while you hear it.">
+<link rel="icon" href="favicon.png" sizes="48x48" type="image/png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- release -->
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300..500;1,300..500&display=swap">
+<link rel="stylesheet" href="atlas.css">
+<canvas id="gl" aria-hidden="true"></canvas>
+<p id="brand" class="caps" data-t="title"></p>
+<nav id="menu"><button id="index" class="caps" data-t="index"></button><button id="sound" class="caps" aria-pressed="true" data-t="sound"></button><button id="info" class="caps" data-t="about"></button><button id="tongue" class="caps"></button></nav>
+<dl id="read" aria-hidden="true"><dt></dt><dd id="amp"></dd><dt></dt><dd id="hz"></dd><dt></dt><dd id="sec"></dd></dl>
+<p id="hint" class="caps" role="status"></p>
+<section id="third">
+  <figure id="pic"><img id="photo" alt=""><figcaption id="by"></figcaption></figure>
+  <div id="who" aria-live="polite"><span id="no" class="caps"></span><h1 id="name"></h1><span id="latin"></span><span id="place"></span><button id="more" class="caps" aria-expanded="false" data-t="more"></button></div>
+  <p id="note"></p>
+  <dl id="data"></dl>
+</section>
+<canvas id="line" role="slider" tabindex="0" aria-valuemin="0" data-t-label="timeline"></canvas>
+<svg id="rail" viewBox="0 0 8.5 39.5" role="img" data-t-label="rail"></svg>
+<div id="scale" aria-hidden="true"><i id="voice"></i><i id="pitch"></i></div>
+<p id="tip" aria-hidden="true"></p>
+<section id="list" class="sheet" data-t-label="index"><button class="shut caps" data-t="close"></button><input id="find" type="search" autocomplete="off" spellcheck="false" data-t-label="search"><div id="names"></div></section>
+<section id="about" class="sheet" data-t-label="about"><button class="shut caps" data-t="close"></button><div>
+  <h2 data-t="title"></h2>
+  <p id="what"></p>
+  <svg viewBox="0 0 520 250" role="img" data-t-label="figure">
+    <g fill="none" stroke="#6f6b63"><ellipse cx="150" cy="176" rx="112" ry="34"/><path d="M150 214V32m-6 10 6-11 6 11"/><path d="M150 176l96-13m-11-5 11 5-9 8"/><path d="M58 196c22 16 58 24 98 24m-10-7 11 7-11 6"/></g>
+    <path fill="none" stroke="#8b8880" d="M150 160 234 72M184 146l20-68M224 106l-54 6M150 160l34-14 40-40 10-34-30 6-34 34z"/>
+    <g id="figpoints"></g>
+    <g fill="#ebe8df" font-size="15"><text x="150" y="20" text-anchor="middle" data-t="pitch"></text><text x="262" y="166" data-t="loud"></text><text x="150" y="242" text-anchor="middle" data-t="time"></text></g>
+    <g transform="translate(410 96)"><path fill="none" stroke="#ffc42e" stroke-width="5" d="M-20-20h40v40h-40z"/><path fill="#ffc42e" d="M-4-4h8v8h-8z"/><text y="-34" fill="#ebe8df" font-size="19" text-anchor="middle" id="sample">0.48</text><text y="48" fill="#ebe8df" font-size="19" text-anchor="middle" id="sample2">3.2</text><text y="82" fill="#8b8880" font-size="14" text-anchor="middle" data-t="marker"></text></g>
+  </svg>
+  <p data-t="guide1"></p><p data-t="guide2"></p><p data-t="guide3"></p>
+  <label id="late"><span data-t="late"></span><input id="delay" type="range" min="0" max="400" step="10"><output id="ms"></output></label>
+  <p id="based"></p><p id="sources"></p><p id="made"></p>
+  <details><summary data-t="all"></summary><ul id="credits"></ul></details>
+</div></section>
+<p id="alert" role="alert" hidden></p>
+<noscript><style>body > * { display: none } .notice { display: block }</style><p class="notice">Este atlas necesita JavaScript. This atlas needs JavaScript.</p></noscript>
+<script src="birds.js"></script><script src="shape.js"></script><script src="core.js"></script><script src="words.js"></script><script src="draw.js"></script><script src="atlas.js"></script>
+</html>
