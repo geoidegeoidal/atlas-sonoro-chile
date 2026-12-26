@@ -1,16 +1,19 @@
 <!doctype html>
 <html lang="es">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, viewport-fit=cover"><meta name="theme-color" content="#000000">
-<title>Atlas sonoro de Chile</title>
+<title>Chincol. Atlas sonoro de las aves de Chile</title>
 <meta name="description" content="110 aves de Chile dibujadas por su propio canto. Mira cómo cada canto se convierte en una figura en tres dimensiones mientras lo escuchas.">
-<link rel="icon" href="favicon.png?v=ecd0fd1f" sizes="48x48" type="image/png">
-<link rel="icon" href="favicon.svg?v=38410161" type="image/svg+xml">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=f8c81d8a">
+<meta name="author" content="Jorge Ulloa Roa">
+<link rel="author" href="https://julloa.space/">
+<link rel="icon" href="favicon.png?v=0243276b" sizes="48x48" type="image/png">
+<link rel="icon" href="favicon.svg?v=63d50eb5" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=df85876e">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://inaturalist-open-data.s3.amazonaws.com https://static.inaturalist.org; media-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="canonical" href="https://julloa.space/atlas-sonoro-chile/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Atlas sonoro de Chile">
+<meta property="og:site_name" content="Chincol">
+<meta property="og:title" content="Chincol. Atlas sonoro de las aves de Chile">
 <meta property="og:description" content="110 aves de Chile dibujadas por su propio canto. Mira cómo cada canto se convierte en una figura en tres dimensiones mientras lo escuchas.">
 <meta property="og:locale" content="es_CL">
 <meta property="og:locale:alternate" content="en_US">
@@ -21,12 +24,14 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300..500;1,300..500&display=swap">
-<link rel="stylesheet" href="atlas.css?v=08539416">
+<link rel="stylesheet" href="atlas.css?v=6ac6bdd1">
 <canvas id="gl" aria-hidden="true"></canvas>
-<p id="brand" class="caps" data-t="title"></p>
+<p id="brand" class="caps"><b data-t="name"></b> <span class="long" data-t="title"></span><span class="short" data-t="short"></span></p>
+<a id="byline" href="https://julloa.space/" data-t="by"></a>
 <nav id="menu"><button id="index" class="caps" data-t="index"></button><button id="sound" class="caps" aria-pressed="true" data-t="sound"></button><button id="info" class="caps" data-t="about"></button><button id="tongue" class="caps"></button></nav>
 <dl id="read" aria-hidden="true"><dt></dt><dd id="amp"></dd><dt></dt><dd id="hz"></dd><dt></dt><dd id="sec"></dd></dl>
 <p id="hint" class="caps" role="status"></p>
+<button id="unmute" class="caps" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.500h3.500L11 4v12l-4.500-3.500H3z"/><path d="m14 7.500 4 5m0-5-4 5"/></svg><span data-t="unmute"></span></button>
 <section id="third">
   <figure id="pic"><img id="photo" alt=""><figcaption id="by"></figcaption></figure>
   <div id="who" aria-live="polite"><span id="no" class="caps"></span><h1 id="name"></h1><span id="latin"></span><span id="place"></span><button id="more" class="caps" aria-expanded="false" data-t="more"></button></div>
@@ -39,8 +44,9 @@
 <p id="tip" aria-hidden="true"></p>
 <section id="list" class="sheet" data-t-label="index"><button class="shut caps" data-t="close"></button><input id="find" type="search" autocomplete="off" spellcheck="false" data-t-label="search"><div id="names"></div></section>
 <section id="about" class="sheet" data-t-label="about"><button class="shut caps" data-t="close"></button><div>
-  <h2 data-t="title"></h2>
-  <p id="what"></p>
+  <h2 data-t="name"></h2>
+  <p id="kind" class="caps" data-t="title"></p>
+  <p id="what"></p><p data-t="why"></p>
   <svg viewBox="0 0 520 250" role="img" data-t-label="figure">
     <g fill="none" stroke="#6f6b63"><ellipse cx="150" cy="176" rx="112" ry="34"/><path d="M150 214V32m-6 10 6-11 6 11"/><path d="M150 176l96-13m-11-5 11 5-9 8"/><path d="M58 196c22 16 58 24 98 24m-10-7 11 7-11 6"/></g>
     <path fill="none" stroke="#8b8880" d="M150 160 234 72M184 146l20-68M224 106l-54 6M150 160l34-14 40-40 10-34-30 6-34 34z"/>
@@ -55,5 +61,5 @@
 </div></section>
 <p id="alert" role="alert" hidden></p>
 <noscript><style>body > * { display: none } .notice { display: block }</style><p class="notice">Este atlas necesita JavaScript. This atlas needs JavaScript.</p></noscript>
-<script src="birds.js?v=4a5c6e6c"></script><script src="shape.js?v=26672883"></script><script src="core.js?v=9ec7af8f"></script><script src="words.js?v=746b114f"></script><script src="draw.js?v=4f16478a"></script><script src="atlas.js?v=3d8be1fd"></script>
+<script src="birds.js?v=4a5c6e6c"></script><script src="shape.js?v=26672883"></script><script src="core.js?v=9ec7af8f"></script><script src="words.js?v=227f1a4f"></script><script src="draw.js?v=4f16478a"></script><script src="atlas.js?v=f9680b93"></script>
 </html>

@@ -13,7 +13,8 @@ import sys
 HERE = pathlib.Path(__file__).parents[1]
 FILES = ["atlas.css", "birds.js", "shape.js", "core.js", "words.js", "draw.js", "atlas.js", "preview.jpg", "favicon.svg", "favicon.png", "apple-touch-icon.png"]
 CLIPS = "audio"  # the songs, as made by clean.py
-TITLE = "Atlas sonoro de Chile"
+NAME = "Chincol"
+TITLE = f"{NAME}. Atlas sonoro de las aves de Chile"
 ABOUT = "110 aves de Chile dibujadas por su propio canto. Mira cómo cada canto se convierte en una figura en tres dimensiones mientras lo escuchas."
 POLICY = "; ".join([
     "default-src 'none'", "script-src 'self'", "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com", "font-src https://fonts.gstatic.com",
@@ -24,7 +25,7 @@ POLICY = "; ".join([
 
 def head(address):
     tags = [f'<meta http-equiv="Content-Security-Policy" content="{POLICY}">', '<meta name="referrer" content="strict-origin-when-cross-origin">']
-    share = {"og:type": "website", "og:title": TITLE, "og:description": ABOUT, "og:locale": "es_CL", "og:locale:alternate": "en_US"}
+    share = {"og:type": "website", "og:site_name": NAME, "og:title": TITLE, "og:description": ABOUT, "og:locale": "es_CL", "og:locale:alternate": "en_US"}
     if address:
         base = address.rstrip("/") + "/"
         tags.append(f'<link rel="canonical" href="{html.escape(base)}">')
@@ -61,7 +62,8 @@ def build(out, address=None):
         shutil.copyfile(HERE / name, out / name)
         mark = hashlib.sha256((HERE / name).read_bytes()).hexdigest()[:8]  # new content, new address: no stale copies
         page = page.replace(f'"{name}"', f'"{name}?v={mark}"')
-    page = page.replace('<html lang="en">', '<html lang="es">').replace("<title>Sound atlas of Chile</title>", f"<title>{TITLE}</title>")
+    page = page.replace('<html lang="en">', '<html lang="es">')
+    page = re.sub(r"<title>[^<]*</title>", f"<title>{TITLE}</title>", page, count=1)
     page = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m[1] + ABOUT, page)
     page = page.replace("<!-- release -->", head(address))
     (out / "index.html").write_text(page, encoding="utf8", newline="\n")

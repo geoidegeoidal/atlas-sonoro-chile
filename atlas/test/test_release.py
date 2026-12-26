@@ -53,6 +53,26 @@ class Release(unittest.TestCase):
         self.assertNotIn('rel="icon" href="data:', html)
         self.assertEqual((self.out / "favicon.png").read_bytes()[:4], b"\x89PNG")
 
+    def test_the_icons_have_the_sizes_the_page_promises(self):
+        self.page()
+        for name, side in (("favicon.png", 48), ("apple-touch-icon.png", 180)):
+            head = (self.out / name).read_bytes()[:24]
+            self.assertEqual((int.from_bytes(head[16:20], "big"), int.from_bytes(head[20:24], "big")), (side, side), name)
+
+    def test_the_page_says_who_created_it_and_where_to_find_them(self):
+        html = self.page()
+        self.assertIn('<meta name="author" content="Jorge Ulloa Roa">', html)
+        self.assertIn('<link rel="author" href="https://julloa.space/">', html)
+
+    def test_the_page_carries_the_name_of_the_atlas_in_both_languages(self):
+        self.assertIn("<title>Chincol. Sound atlas of the birds of Chile</title>", (release.HERE / "index.html").read_text(encoding="utf8"))
+        html = self.page()
+        self.assertIn("<title>Chincol. Atlas sonoro de las aves de Chile</title>", html)
+        self.assertIn('<meta property="og:title" content="Chincol. Atlas sonoro de las aves de Chile">', html)
+        self.assertIn('<meta property="og:site_name" content="Chincol">', html)
+        for old_name in ("Atlas sonoro de Chile", "Sound atlas of Chile"):
+            self.assertNotIn(old_name, html)
+
     def test_share_picture_needs_the_public_address(self):
         self.assertNotIn("og:image", self.page())
         self.assertIn('property="og:image" content="https://example.org/atlas/preview.jpg"', self.page("https://example.org/atlas"))

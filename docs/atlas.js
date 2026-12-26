@@ -80,7 +80,7 @@ $('delay').oninput = () => { late = +$('delay').value; remembered.set('atlas-lat
 const part = (name, value) => { const e = make('div'), d = make('dd'); if (typeof value === 'string') d.textContent = value; else d.innerHTML = value.svg; e.append(make('dt', name), d); return e; };
 function label() {
   const b = cur.bird, all = cur.points.map(q => q.hz).sort((x, y) => x - y), from = all[Math.floor(all.length * .03)], to = all[Math.floor(all.length * .97)], most = Math.max(...b.months);
-  document.title = `${called(b)}. ${say.title}`; $('no').textContent = `${plate(cur)} / ${forms.length}`; $('name').textContent = called(b); $('latin').replaceChildren(make('i', b.latin), ` · ${other(b)}`);
+  document.title = `${called(b) === say.name ? '' : `${called(b)}. `}${say.name}: ${say.title}`; $('no').textContent = `${plate(cur)} / ${forms.length}`; $('name').textContent = called(b); $('latin').replaceChildren(make('i', b.latin), ` · ${other(b)}`);
   $('place').textContent = `${b.place} · ${degrees(b.lat)} · ${new Date(`${b.date}T12:00`).toLocaleDateString(lang, { month: 'long', year: 'numeric' })}`;
   $('photo').alt = called(b); $('by').textContent = say.credit.replace('{p}', signed(b.photo.credit)).replace('{s}', signed(b.credit)); $('note').textContent = b.note[lang];
   const status = [say.origins[b.origin], say.levels[b.iucn], b.chile && b.chile !== b.iucn && say.inChile.replace('{s}', say.levels[b.chile])].filter(Boolean).join('. ');
@@ -160,16 +160,17 @@ function measure() {
   const W = innerWidth, t = $('third').getBoundingClientRect(), rail = $('rail').getBoundingClientRect(), top = Math.max($('brand').getBoundingClientRect().bottom, $('menu').getBoundingClientRect().bottom) + 12;
   const floor = root.classList.contains('facts') ? room.y + room.h : t.top - 12, right = W < 700 ? W - (W - rail.left) * .45 : rail.left - 16; // on a phone the song may lean a little over Chile
   room = { x: t.left, y: top, w: Math.max(120, right - t.left), h: Math.max(90, floor - top) };
-  coarse = matchMedia('(pointer: coarse)').matches; $('hint').style.width = `${room.w}px`; $('hint').style.transform = `translate(${room.x}px, ${room.y + room.h - 30}px)`;
+  coarse = matchMedia('(pointer: coarse)').matches; $('hint').style.width = `${room.w}px`; $('hint').style.transform = `translate(${room.x}px, ${room.y + room.h - 30}px)`; $('unmute').style.transform = `translate(calc(${room.x + room.w / 2}px - 50%), ${room.y + room.h - 92}px)`;
 }
 addEventListener('resize', measure); new ResizeObserver(measure).observe($('third'));
 
 // As in the film: the reading of this instant
 const set = (id, text) => { if ($(id).textContent !== text) $(id).textContent = text; };
-/** The line under the song says how to move, until the first move; and it asks for a click for as long as the browser holds the sound back. */
+/** The line under the song says how to move, until the first move. For as long as the browser holds the sound back, a button asks for it and the menu does not show it as on. */
 function prompt() {
-  const kind = coarse ? 'touch' : 'mouse', held = sound && song?.blocked, show = held || song?.silent || !met ? '1' : '0';
-  set('hint', song?.silent ? say.silent : (held ? say.hint : say.south)[kind]); if ($('hint').style.opacity !== show) $('hint').style.opacity = show;
+  const held = !!(sound && song?.blocked), show = song?.silent || !met ? '1' : '0';
+  set('hint', song?.silent ? say.silent : say.south[coarse ? 'touch' : 'mouse']); if ($('hint').style.opacity !== show) $('hint').style.opacity = show;
+  if ($('unmute').hidden === held) { $('unmute').hidden = !held; $('sound').classList.toggle('held', held); }
 }
 function reading(t) {
   const length = songLength(cur.bird), p = t >= 0 && t <= length ? soundAt(cur.points, t) : null;

@@ -104,6 +104,7 @@ test('both languages say whose work the atlas builds on and who made it', () => 
     assert.match(say.based, /Lucio Arese/); assert.match(say.based, /youtube\.com\/watch\?v=7lEiYqCV25s/); assert.match(say.sources, /inaturalist\.org/);
     assert.match(say.sources, /filter|filtr/, 'the licences ask to say that the recordings were changed'); assert.doesNotMatch(say.sources, /unchanged|sin cambios/);
     assert.match(say.made, /Jorge Ulloa Roa/); assert.match(say.made, /href="https:\/\/github\.com\/geoidegeoidal"/); assert.match(say.made, /href="https:\/\/www\.linkedin\.com\/in\/jorge-ulloa-roa\/"/);
+    assert.match(say.made, /Created by|Creado por/); assert.match(say.made, /href="https:\/\/julloa\.space\/"/, 'the site of whoever created the atlas'); assert.match(say.by, /Jorge Ulloa Roa/);
   }
 });
 
@@ -130,8 +131,10 @@ test('both languages have every word the screen shows', () => {
   for (const say of [WORDS.es, WORDS.en]) {
     assert.ok(say.what.includes('{n}'), 'the count of birds comes from the data');
     assert.equal(say.read.length, 3); assert.equal(say.facts.length, 6); assert.equal(say.months.length, 12);
-    assert.ok(say.south.mouse && say.south.touch && say.hint.mouse.startsWith(say.south.mouse) && say.hint.touch.startsWith(say.south.touch), 'how to move, alone or with the request for a click');
-    assert.ok(say.hint.mouse && say.hint.touch && say.caveat.length > 30 && say.index && say.sound && say.about && say.more && say.close && say.search && say.none);
+    assert.equal(say.name, 'Chincol'); assert.match(say.title, /aves de Chile|birds of Chile/, 'the atlas holds birds only, and its line says so');
+    assert.ok(say.short && say.title.startsWith(say.short), 'where the whole line does not fit, its beginning stands for it'); assert.match(say.why, /chincol/, 'why the atlas carries that name');
+    assert.ok(say.south.mouse && say.south.touch, 'how to move'); assert.ok(say.unmute && !say.hint, 'the request to let the sound out is a button of its own, not part of the line that says how to move');
+    assert.ok(say.caveat.length > 30 && say.index && say.sound && say.about && say.more && say.close && say.search && say.none);
     for (const zone of ['north', 'centre', 'south', 'patagonia']) assert.ok(say.parts[zone][0], zone);
   }
 });

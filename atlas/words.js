@@ -1,11 +1,11 @@
 // Interface text in English and Spanish. The first language comes from the browser. {n} is a number.
-const FILM = 'https://www.youtube.com/watch?v=7lEiYqCV25s', GITHUB = 'https://github.com/geoidegeoidal', LINKEDIN = 'https://www.linkedin.com/in/jorge-ulloa-roa/';
+const FILM = 'https://www.youtube.com/watch?v=7lEiYqCV25s', GITHUB = 'https://github.com/geoidegeoidal', LINKEDIN = 'https://www.linkedin.com/in/jorge-ulloa-roa/', SITE = 'https://julloa.space/';
 const WORDS = {
   en: {
-    title: 'Sound atlas of Chile', other: 'Español', index: 'Index', sound: 'Sound', about: 'About', more: 'Facts', close: 'Close',
+    name: 'Chincol', title: 'Sound atlas of the birds of Chile', short: 'Sound atlas', why: 'It is named after the chincol, a native sparrow that lives across most of Chile and whose song changes from place to place.', other: 'Español', index: 'Index', sound: 'Sound', about: 'About', more: 'Facts', close: 'Close',
     search: 'Find a bird', none: 'No bird has that name. Try part of its name in Spanish, English or Latin.',
     timeline: 'Song timeline', rail: 'Chile: every dot is a bird, from north to south', silent: 'The sound could not load. The song is drawn in silence.',
-    read: ['Amplitude', 'Pitch', 'Time'], seconds: 's', south: { mouse: 'Scroll to go south', touch: 'Swipe to go south' }, hint: { mouse: 'Scroll to go south · click to hear', touch: 'Swipe to go south · tap to hear' },
+    read: ['Amplitude', 'Pitch', 'Time'], seconds: 's', south: { mouse: 'Scroll to go south', touch: 'Swipe to go south' }, unmute: 'Turn sound on', by: 'by Jorge Ulloa Roa',
     facts: ['Range', 'Sightings', 'Status', 'Family', 'Voice', 'Seen'], between: '{a} to {b}', months: 'JFMAMJJASOND', seen: 'Months when it is reported', credit: 'Photo: {p}. Sound: {s}.',
     levels: { LC: 'Least concern', NT: 'Near threatened', VU: 'Vulnerable', EN: 'Endangered', CR: 'Critically endangered' }, origins: { native: 'Native', endemic: 'Lives only in Chile', introduced: 'Introduced' }, inChile: 'In Chile: {s}',
     parts: { north: ['North'], centre: ['Centre'], south: ['South'], patagonia: ['Patagonia'] },
@@ -18,15 +18,15 @@ const WORDS = {
     based: `Based on <a href="${FILM}">Visualizing Bird Songs</a>, a film by Lucio Arese. Drawing a song as points in space, each with its numbers, is his idea.`,
     sources: 'Recordings and photographs belong to their authors, who shared them on <a href="https://www.inaturalist.org">iNaturalist</a> under Creative Commons licences, many for non-commercial use only. Each song plays here from a copy of its recording, trimmed to the stretch that is drawn and changed for the atlas: what lay below the voice of the bird was filtered out, steady background was lowered and the loudness was levelled. Every copy keeps the licence of its recording, linked in the credits below. The forms were measured from the recordings. The notes were written with the help of Wikipedia. The map is from Natural Earth.',
     caveat: 'Range, sightings and months also come from iNaturalist: they show where and when people report each bird, which is not a census.',
-    made: `<span>Made by <b>Jorge Ulloa Roa</b></span> <a href="${GITHUB}">GitHub</a> <a href="${LINKEDIN}">LinkedIn</a> <a href="${GITHUB}/atlas-sonoro-chile">Source code</a>`,
+    made: `<span>Created by <b>Jorge Ulloa Roa</b></span> <a href="${SITE}">julloa.space</a> <a href="${GITHUB}">GitHub</a> <a href="${LINKEDIN}">LinkedIn</a> <a href="${GITHUB}/atlas-sonoro-chile">Source code</a>`,
     all: 'Every recording and photograph', soundLink: 'Sound', photoLink: 'Photo',
     webgl: 'This atlas needs WebGL 2, which this browser does not offer.',
   },
   es: {
-    title: 'Atlas sonoro de Chile', other: 'English', index: 'Índice', sound: 'Sonido', about: 'Acerca', more: 'Datos', close: 'Cerrar',
+    name: 'Chincol', title: 'Atlas sonoro de las aves de Chile', short: 'Atlas sonoro', why: 'Lleva el nombre del chincol, un ave nativa que vive en casi todo Chile y cuyo canto cambia de una zona a otra.', other: 'English', index: 'Índice', sound: 'Sonido', about: 'Acerca', more: 'Datos', close: 'Cerrar',
     search: 'Buscar un ave', none: 'Ningún ave tiene ese nombre. Prueba con una parte del nombre en español, inglés o latín.',
     timeline: 'Línea de tiempo del canto', rail: 'Chile: cada punto es un ave, de norte a sur', silent: 'No se pudo cargar el sonido. El canto se dibuja en silencio.',
-    read: ['Amplitud', 'Tono', 'Tiempo'], seconds: 's', south: { mouse: 'Baja para ir al sur', touch: 'Desliza para ir al sur' }, hint: { mouse: 'Baja para ir al sur · haz clic para oír', touch: 'Desliza para ir al sur · toca para oír' },
+    read: ['Amplitud', 'Tono', 'Tiempo'], seconds: 's', south: { mouse: 'Baja para ir al sur', touch: 'Desliza para ir al sur' }, unmute: 'Activar sonido', by: 'por Jorge Ulloa Roa',
     facts: ['Distribución', 'Registros', 'Estado', 'Familia', 'Voz', 'Se ve'], between: '{a} a {b}', months: 'EFMAMJJASOND', seen: 'Meses en que se registra', credit: 'Foto: {p}. Sonido: {s}.',
     levels: { LC: 'Preocupación menor', NT: 'Casi amenazada', VU: 'Vulnerable', EN: 'En peligro', CR: 'En peligro crítico' }, origins: { native: 'Nativa', endemic: 'Solo vive en Chile', introduced: 'Introducida' }, inChile: 'En Chile: {s}',
     parts: { north: ['Norte'], centre: ['Centro'], south: ['Sur'], patagonia: ['Patagonia'] },
@@ -39,7 +39,7 @@ const WORDS = {
     based: `Basado en <a href="${FILM}">Visualizing Bird Songs</a>, una película de Lucio Arese. Suya es la idea de dibujar un canto como puntos en el espacio, cada uno con sus números.`,
     sources: 'Las grabaciones y fotografías son de sus autores, que las compartieron en <a href="https://www.inaturalist.org">iNaturalist</a> con licencias Creative Commons, muchas solo para uso no comercial. Cada canto suena aquí desde una copia de su grabación, recortada al tramo que se dibuja y modificada para el atlas: se filtró lo que quedaba bajo la voz del ave, se bajó el ruido de fondo constante y se niveló el volumen. Cada copia conserva la licencia de su grabación, enlazada en los créditos de abajo. Las figuras se midieron a partir de las grabaciones. Los textos se escribieron con apoyo de Wikipedia. El mapa es de Natural Earth.',
     caveat: 'La distribución, los registros y los meses también vienen de iNaturalist: muestran dónde y cuándo la gente reporta cada ave, no son un censo.',
-    made: `<span>Hecho por <b>Jorge Ulloa Roa</b></span> <a href="${GITHUB}">GitHub</a> <a href="${LINKEDIN}">LinkedIn</a> <a href="${GITHUB}/atlas-sonoro-chile">Código del atlas</a>`,
+    made: `<span>Creado por <b>Jorge Ulloa Roa</b></span> <a href="${SITE}">julloa.space</a> <a href="${GITHUB}">GitHub</a> <a href="${LINKEDIN}">LinkedIn</a> <a href="${GITHUB}/atlas-sonoro-chile">Código del atlas</a>`,
     all: 'Todas las grabaciones y fotografías', soundLink: 'Sonido', photoLink: 'Foto',
     webgl: 'Este atlas necesita WebGL 2 y este navegador no lo ofrece.',
   },

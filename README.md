@@ -1,8 +1,9 @@
-<h1 align="center">Atlas sonoro de Chile</h1>
+<h1 align="center">Chincol</h1>
 
 <p align="center">
-  <b>110 aves de Chile, cada una dibujada por su propio canto.</b><br>
-  Mientras suena la grabación, el canto crece como una figura de puntos y líneas en tres dimensiones.
+  <b>Atlas sonoro de las aves de Chile: 110 aves, cada una dibujada por su propio canto.</b><br>
+  Mientras suena la grabación, el canto crece como una figura de puntos y líneas en tres dimensiones.<br>
+  Lleva el nombre del chincol, un ave nativa que vive en casi todo Chile y cuyo canto cambia de una zona a otra.
 </p>
 
 <p align="center">
@@ -138,5 +139,5 @@ Este repositorio guarda las mediciones, los créditos, los enlaces y los 110 aud
 
 ## Autor
 
-Hecho por **Jorge Ulloa Roa**, geógrafo.
+Creado por **Jorge Ulloa Roa**, geógrafo.
 [GitHub](https://github.com/geoidegeoidal) · [LinkedIn](https://www.linkedin.com/in/jorge-ulloa-roa/) · [julloa.space](https://julloa.space/)

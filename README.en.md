@@ -1,8 +1,9 @@
-<h1 align="center">Atlas sonoro de Chile</h1>
+<h1 align="center">Chincol</h1>
 
 <p align="center">
-  <b>A sound atlas of 110 Chilean birds, each one drawn by its own song.</b><br>
-  While the recording plays, the song grows into a form of points and lines in three dimensions.
+  <b>A sound atlas of the birds of Chile: 110 birds, each one drawn by its own song.</b><br>
+  While the recording plays, the song grows into a form of points and lines in three dimensions.<br>
+  It is named after the chincol, a native sparrow that lives across most of Chile and whose song changes from place to place.
 </p>
 
 <p align="center">
@@ -138,5 +139,5 @@ This repository keeps the measurements, the credits, the links and the 110 chang
 
 ## Author
 
-Made by **Jorge Ulloa Roa**, geographer.
+Created by **Jorge Ulloa Roa**, geographer.
 [GitHub](https://github.com/geoidegeoidal) · [LinkedIn](https://www.linkedin.com/in/jorge-ulloa-roa/) · [julloa.space](https://julloa.space/)
