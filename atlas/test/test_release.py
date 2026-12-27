@@ -73,6 +73,17 @@ class Release(unittest.TestCase):
         for old_name in ("Atlas sonoro de Chile", "Sound atlas of Chile"):
             self.assertNotIn(old_name, html)
 
+    def test_what_the_facts_button_unfolds_is_one_box_and_the_button_stays_outside_it(self):
+        """On a short screen that box scrolls. The name and the button that closes it never do: the button was once pushed out of sight."""
+        box = re.search(r'<div id="rest">(.*?)</div>\n', (release.HERE / "index.html").read_text(encoding="utf8"), re.S).group(1)
+        self.assertIn('id="note"', box)
+        self.assertIn('id="data"', box)
+        self.assertNotIn('id="more"', box)
+        self.assertNotIn('id="name"', box)
+        css = (release.HERE / "atlas.css").read_text(encoding="utf8")
+        self.assertRegex(css, r"#rest \{[^}]*overflow: auto")
+        self.assertNotRegex(css, r"\.facts #third \{[^}]*overflow")  # the caption itself never scrolls its name away
+
     def test_share_picture_needs_the_public_address(self):
         self.assertNotIn("og:image", self.page())
         self.assertIn('property="og:image" content="https://example.org/atlas/preview.jpg"', self.page("https://example.org/atlas"))

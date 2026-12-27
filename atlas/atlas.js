@@ -96,7 +96,7 @@ function go(n, quiet = false) {
   const b = cur.bird, d = dots[n]; for (const id of ['now', 'halo']) { $(id).setAttribute('cx', d.x); $(id).setAttribute('cy', d.y); }
   $('range').setAttribute('y', mapY(b.reach[0]) - .1); $('range').setAttribute('height', Math.max(.7, b.reach[0] - b.reach[1] + .2)); // the coast lights up where the bird is reported
   $('photo').classList.remove('here'); $('photo').onload = e => e.target.classList.add('here'); $('photo').src = b.photo.url; // never the bird before
-  label(); history.replaceState(null, '', `#${cur.slug}`); if (!quiet) met = true;
+  label(); $('rest').scrollTop = 0; history.replaceState(null, '', `#${cur.slug}`); if (!quiet) met = true; // a new bird is read from its first line
   song?.pause(); song = null; if (sound) sing(0);
   for (const e of $('names').querySelectorAll('[aria-current]')) e.removeAttribute('aria-current'); cur.entry?.setAttribute('aria-current', 'true');
 }
